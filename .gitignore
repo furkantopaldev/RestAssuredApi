@@ -1,0 +1,19 @@
+# Maven derleme ciktilari ve Allure sonuclari
+target/
+allure-results/
+allure-report/
+
+# Gizli yapilandirma (sifre ve token ortam degiskenlerinden okunur)
+.env
+*.local.properties
+
+# IDE ve isletim sistemi
+.idea/
+*.iml
+.vscode/
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Loglar
+*.log
