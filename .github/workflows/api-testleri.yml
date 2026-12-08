@@ -1,0 +1,50 @@
+# API otomasyon testlerini GitHub Actions'ta calistirir.
+#
+# - Her push, pull request ve elle baslatmada (Actions sekmesi -> Run workflow) calisir.
+# - Bir test fail olursa "Testleri calistir" adimi hata verir ve pipeline kirmizi olur.
+# - Rapor adimlari "if: always()" ile test fail olsa da calisir; sonuclar artifact olarak saklanir.
+# - RB kullanici adi ve sifresi repo Secrets'tan gelir; dosyada yazmaz, loglarda GitHub maskeler.
+
+name: API Testleri
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - name: Kodu al
+        uses: actions/checkout@v4
+
+      - name: Java 17 kur (Maven onbellegi ile)
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+          cache: maven
+
+      - name: Testleri calistir
+        env:
+          RB_USERNAME: ${{ secrets.RB_USERNAME }}
+          RB_PASSWORD: ${{ secrets.RB_PASSWORD }}
+        run: mvn -B clean test
+
+      - name: Allure raporunu uret
+        if: always()
+        run: mvn -B allure:report
+
+      - name: Raporlari sakla
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: test-raporlari-${{ github.run_number }}
+          path: |
+            target/site/allure-maven-plugin
+            target/allure-results
+            target/surefire-reports
+          retention-days: 30
