@@ -2,6 +2,9 @@
 target/
 allure-results/
 allure-report/
+# allure-maven eklentisinin indirdigi Allure programi (mvn allure:serve / allure:report).
+# Kodumuzun parcasi degil; her makinede ve CI'da eklenti yeniden indirir.
+.allure/
 
 # Gizli yapilandirma (sifre ve token ortam degiskenlerinden okunur)
 .env
