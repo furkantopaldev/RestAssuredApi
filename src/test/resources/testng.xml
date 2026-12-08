@@ -1,5 +1,7 @@
 <!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
-<suite name="API Otomasyon">
+<!-- configfailurepolicy="continue": bir testin temizligi (@AfterMethod) hata verirse
+     sonraki testler atlanmaz, calismaya devam eder. Temizlik hatasi raporda ayrica gorunur. -->
+<suite name="API Otomasyon" configfailurepolicy="continue">
     <test name="Tum testler">
         <packages>
             <package name="com.furkantopal.api.*"/>

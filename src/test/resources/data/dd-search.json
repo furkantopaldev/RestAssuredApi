@@ -1,0 +1,37 @@
+[
+  {
+    "senaryo": "var olan urun - jeans",
+    "aramaKelimesi": "jeans",
+    "beklenenKod": 200,
+    "sonucBos": false,
+    "kaynak": "DOK + MAN (PROD-003)"
+  },
+  {
+    "senaryo": "buyuk harf - JEANS",
+    "aramaKelimesi": "JEANS",
+    "beklenenKod": 200,
+    "sonucBos": false,
+    "kaynak": "MAN (PROD-004)"
+  },
+  {
+    "senaryo": "kismi kelime - top",
+    "aramaKelimesi": "top",
+    "beklenenKod": 200,
+    "sonucBos": false,
+    "kaynak": "MAN (PROD-005)"
+  },
+  {
+    "senaryo": "dokumandaki ornek - tshirt",
+    "aramaKelimesi": "tshirt",
+    "beklenenKod": 200,
+    "sonucBos": false,
+    "kaynak": "DOK"
+  },
+  {
+    "senaryo": "olmayan urun - asdasd",
+    "aramaKelimesi": "asdasd",
+    "beklenenKod": 200,
+    "sonucBos": true,
+    "kaynak": "MAN (PROD-006)"
+  }
+]

@@ -1,6 +1,7 @@
 package com.furkantopal.api.support;
 
 import com.furkantopal.api.config.Config;
+import io.restassured.path.json.JsonPath;
 import io.restassured.response.Response;
 
 import static org.testng.Assert.assertEquals;
@@ -30,5 +31,17 @@ public final class OrtakDogrulamalar {
     public static void aeResponseCode(Object responseCode, int beklenen) {
         assertNotNull(responseCode, "Yanitta responseCode alani yok");
         assertEquals(responseCode, beklenen, "Body'deki responseCode");
+    }
+
+    /**
+     * Automation Exercise sonucunu tam olarak dogrular: HTTP 200 (G-01), body'deki responseCode ve mesaj.
+     * JSON okunan govdeyi dondurur.
+     */
+    public static JsonPath aeSonucu(Response yanit, int beklenenKod, String beklenenMesaj) {
+        httpDurumu(yanit, 200);
+        JsonPath json = YanitOkuyucu.json(yanit);
+        aeResponseCode(json.get("responseCode"), beklenenKod);
+        assertEquals(json.get("message"), beklenenMesaj, "Body'deki message");
+        return json;
     }
 }

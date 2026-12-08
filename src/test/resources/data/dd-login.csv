@@ -1,0 +1,7 @@
+senaryo,email,password,beklenenSonuc,beklenenKod,beklenenMesaj,kaynak
+gecerli bilgiler,<GECERLI_EMAIL>,<GECERLI_SIFRE>,basarili,200,User exists!,DOK
+hatali sifre,<GECERLI_EMAIL>,YanlisSifre123,basarisiz,404,User not found!,CIK (API 10)
+gecersiz e-posta formati,gecersiz-eposta,Test123,basarisiz,404,User not found!,CIK (API 10)
+bos e-posta,,<GECERLI_SIFRE>,basarisiz,404,User not found!,CIK (API 10)
+bos sifre,<GECERLI_EMAIL>,,basarisiz,404,User not found!,CIK (API 10)
+ikisi de bos,,,basarisiz,404,User not found!,CIK (API 10)

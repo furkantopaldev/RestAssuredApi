@@ -2,7 +2,9 @@ package com.furkantopal.api.tests.rb;
 
 import com.furkantopal.api.config.Config;
 import com.furkantopal.api.endpoints.RestfulBookerApi;
+import com.furkantopal.api.support.TestVerisi;
 import com.furkantopal.api.support.YanitOkuyucu;
+import io.restassured.path.json.JsonPath;
 import io.restassured.response.Response;
 import org.testng.annotations.Test;
 
@@ -11,6 +13,7 @@ import static com.furkantopal.api.support.OrtakDogrulamalar.yanitSuresiEsikAltin
 import static org.testng.Assert.assertEquals;
 import static org.testng.Assert.assertFalse;
 import static org.testng.Assert.assertNotNull;
+import static org.testng.Assert.assertNull;
 import static org.testng.Assert.assertTrue;
 
 public class RbTemelTestler {
@@ -40,5 +43,18 @@ public class RbTemelTestler {
         String token = YanitOkuyucu.json(yanit).get("token");
         assertNotNull(token, "Yanitta token alani yok");
         assertFalse(token.isBlank(), "token bos");
+    }
+
+    @Test(groups = {"rb", "negative"},
+          description = "RB-N01: Yanlis sifreyle token alinamaz (HTTP 200, reason Bad credentials; G-13)")
+    public void rbN01_yanlisSifreIleTokenAlinamaz() {
+        Response yanit = rb.tokenAl(Config.gizli("RB_USERNAME"), "yanlis." + TestVerisi.benzersizEk());
+
+        httpDurumu(yanit, 200);
+        JsonPath json = YanitOkuyucu.json(yanit);
+        String neden = json.get("reason");
+        assertEquals(neden, "Bad credentials", "Body'deki reason");
+        Object token = json.get("token");
+        assertNull(token, "Yanlis sifreyle token uretilmemeli");
     }
 }

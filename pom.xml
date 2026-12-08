@@ -78,8 +78,12 @@
                     <suiteXmlFiles>
                         <suiteXmlFile>src/test/resources/testng.xml</suiteXmlFile>
                     </suiteXmlFiles>
-                    <!-- Allure adimlari icin AspectJ ajani -->
-                    <argLine>-javaagent:"${settings.localRepository}/org/aspectj/aspectjweaver/${aspectj.version}/aspectjweaver-${aspectj.version}.jar"</argLine>
+                    <!-- Allure adimlari icin AspectJ ajani.
+                         -Duser.language=en -Duser.country=US: testler Ingilizce yerel ayarla calisir.
+                         Neden: RestAssured 5.5.0, Turkce yerel ayarda (tr-TR) 400 ve ustu kodlu
+                         GET/PUT/DELETE yanitlarinda HttpResponseException firlatiyor ("FAILURE".toLowerCase()
+                         Turkcede "faılure" oluyor, hata isleyicisi bulunamiyor). RestAssured 6.1.0'da duzeltildi. -->
+                    <argLine>-Duser.language=en -Duser.country=US -javaagent:"${settings.localRepository}/org/aspectj/aspectjweaver/${aspectj.version}/aspectjweaver-${aspectj.version}.jar"</argLine>
                     <systemPropertyVariables>
                         <env>${env}</env>
                         <allure.results.directory>${project.build.directory}/allure-results</allure.results.directory>

@@ -15,10 +15,17 @@ public final class YanitOkuyucu {
     private YanitOkuyucu() {
     }
 
+    /** Govde JSON nesnesi/dizisi ile mi basliyor? (Hata yanitlari "Bad Request" gibi duz metin olabilir.) */
+    public static boolean jsonMu(Response yanit) {
+        String govde = yanit.asString();
+        String bas = govde == null ? "" : govde.trim();
+        return bas.startsWith("{") || bas.startsWith("[");
+    }
+
     public static JsonPath json(Response yanit) {
         String govde = yanit.asString();
         String bas = govde == null ? "" : govde.trim();
-        if (!(bas.startsWith("{") || bas.startsWith("["))) {
+        if (!jsonMu(yanit)) {
             throw new AssertionError("JSON beklenirken farkli icerik geldi (olasi servis kesintisi). "
                     + "HTTP " + yanit.getStatusCode()
                     + ", Content-Type: " + yanit.getContentType()
