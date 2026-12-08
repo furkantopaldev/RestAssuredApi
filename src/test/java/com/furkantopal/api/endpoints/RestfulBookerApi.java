@@ -64,6 +64,11 @@ public class RestfulBookerApi {
         return yetki.uygula(jsonIstek()).body(govde).put("/booking/{id}", id);
     }
 
+    /** PartialUpdateBooking: PATCH /booking/{id} */
+    public Response rezervasyonKismiGuncelle(Object id, Object govde, Yetki yetki) {
+        return yetki.uygula(jsonIstek()).body(govde).patch("/booking/{id}", id);
+    }
+
     /** DeleteBooking: DELETE /booking/{id} */
     public Response rezervasyonSil(Object id, Yetki yetki) {
         return yetki.uygula(istek()).delete("/booking/{id}", id);

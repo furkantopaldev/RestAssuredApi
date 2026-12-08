@@ -1,0 +1,8 @@
+﻿Uygulama: rb
+Kosu: 3
+Baslangic: 12/08/2026 13:58:19
+Bitis: 12/08/2026 13:58:53
+
+[ERROR]   RbRezervasyonTestleri.rbN09_firstnameEksikReddedilir:140 The following asserts failed:
+[ERROR]   RbRezervasyonTestleri.rbN10_gecersizTotalpriceReddedilir:169 The following asserts failed:
+[ERROR] Tests run: 14, Failures: 2, Errors: 0, Skipped: 0

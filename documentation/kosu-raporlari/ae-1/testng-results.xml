@@ -1,0 +1,331 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="24" passed="24" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-12-08T13:54:05 TRT" name="API Otomasyon" finished-at="2026-12-08T13:54:42 TRT" duration-ms="37444">
+    <groups>
+      <group name="negative">
+        <method signature="AeHesapTestleri.aeN05_girisDogrulamadaEpostaEksik()[pri:0, instance:com.furkantopal.api.tests.ae.AeHesapTestleri@526e8108]" name="aeN05_girisDogrulamadaEpostaEksik" class="com.furkantopal.api.tests.ae.AeHesapTestleri"/>
+        <method signature="AeHesapTestleri.aeN08_kayitliOlmayanKullanici()[pri:0, instance:com.furkantopal.api.tests.ae.AeHesapTestleri@526e8108]" name="aeN08_kayitliOlmayanKullanici" class="com.furkantopal.api.tests.ae.AeHesapTestleri"/>
+        <method signature="AeHesapTestleri.aeN10_ayniEpostaIleIkinciKayit()[pri:0, instance:com.furkantopal.api.tests.ae.AeHesapTestleri@526e8108]" name="aeN10_ayniEpostaIleIkinciKayit" class="com.furkantopal.api.tests.ae.AeHesapTestleri"/>
+        <method signature="AeParametrikTestler.dd01_girisBasarisiz(java.lang.String,java.util.Map)[pri:0, instance:com.furkantopal.api.tests.ae.AeParametrikTestler@4dcbae55]" name="dd01_girisBasarisiz" class="com.furkantopal.api.tests.ae.AeParametrikTestler"/>
+        <method signature="AeParametrikTestler.dd02_aramaSonucDonmez(java.lang.String,java.util.Map)[pri:0, instance:com.furkantopal.api.tests.ae.AeParametrikTestler@4dcbae55]" name="dd02_aramaSonucDonmez" class="com.furkantopal.api.tests.ae.AeParametrikTestler"/>
+        <method signature="AeUrunTestleri.aeN01_urunListesineYanlisMetot()[pri:0, instance:com.furkantopal.api.tests.ae.AeUrunTestleri@4a9860]" name="aeN01_urunListesineYanlisMetot" class="com.furkantopal.api.tests.ae.AeUrunTestleri"/>
+        <method signature="AeUrunTestleri.aeN02_markaListesineYanlisMetot()[pri:0, instance:com.furkantopal.api.tests.ae.AeUrunTestleri@4a9860]" name="aeN02_markaListesineYanlisMetot" class="com.furkantopal.api.tests.ae.AeUrunTestleri"/>
+        <method signature="AeUrunTestleri.aeN03_aramaParametresiEksik()[pri:0, instance:com.furkantopal.api.tests.ae.AeUrunTestleri@4a9860]" name="aeN03_aramaParametresiEksik" class="com.furkantopal.api.tests.ae.AeUrunTestleri"/>
+      </group> <!-- negative -->
+      <group name="ae">
+        <method signature="AeE2ETesti.aeE2E_kullaniciYasamDongusu()[pri:0, instance:com.furkantopal.api.tests.ae.AeE2ETesti@6adc5b9c]" name="aeE2E_kullaniciYasamDongusu" class="com.furkantopal.api.tests.ae.AeE2ETesti"/>
+        <method signature="AeHesapTestleri.aeN05_girisDogrulamadaEpostaEksik()[pri:0, instance:com.furkantopal.api.tests.ae.AeHesapTestleri@526e8108]" name="aeN05_girisDogrulamadaEpostaEksik" class="com.furkantopal.api.tests.ae.AeHesapTestleri"/>
+        <method signature="AeHesapTestleri.aeN08_kayitliOlmayanKullanici()[pri:0, instance:com.furkantopal.api.tests.ae.AeHesapTestleri@526e8108]" name="aeN08_kayitliOlmayanKullanici" class="com.furkantopal.api.tests.ae.AeHesapTestleri"/>
+        <method signature="AeHesapTestleri.aeN10_ayniEpostaIleIkinciKayit()[pri:0, instance:com.furkantopal.api.tests.ae.AeHesapTestleri@526e8108]" name="aeN10_ayniEpostaIleIkinciKayit" class="com.furkantopal.api.tests.ae.AeHesapTestleri"/>
+        <method signature="AeHesapTestleri.aeP06_kullaniciOlusturulur()[pri:0, instance:com.furkantopal.api.tests.ae.AeHesapTestleri@526e8108]" name="aeP06_kullaniciOlusturulur" class="com.furkantopal.api.tests.ae.AeHesapTestleri"/>
+        <method signature="AeHesapTestleri.aeP07_kayitliKullaniciGirisDogrulanir()[pri:0, instance:com.furkantopal.api.tests.ae.AeHesapTestleri@526e8108]" name="aeP07_kayitliKullaniciGirisDogrulanir" class="com.furkantopal.api.tests.ae.AeHesapTestleri"/>
+        <method signature="AeHesapTestleri.aeP08_kullaniciDetayiDoner()[pri:0, instance:com.furkantopal.api.tests.ae.AeHesapTestleri@526e8108]" name="aeP08_kullaniciDetayiDoner" class="com.furkantopal.api.tests.ae.AeHesapTestleri"/>
+        <method signature="AeParametrikTestler.dd01_girisBasarili(java.lang.String,java.util.Map)[pri:0, instance:com.furkantopal.api.tests.ae.AeParametrikTestler@4dcbae55]" name="dd01_girisBasarili" class="com.furkantopal.api.tests.ae.AeParametrikTestler"/>
+        <method signature="AeParametrikTestler.dd01_girisBasarisiz(java.lang.String,java.util.Map)[pri:0, instance:com.furkantopal.api.tests.ae.AeParametrikTestler@4dcbae55]" name="dd01_girisBasarisiz" class="com.furkantopal.api.tests.ae.AeParametrikTestler"/>
+        <method signature="AeParametrikTestler.dd02_aramaSonucDoner(java.lang.String,java.util.Map)[pri:0, instance:com.furkantopal.api.tests.ae.AeParametrikTestler@4dcbae55]" name="dd02_aramaSonucDoner" class="com.furkantopal.api.tests.ae.AeParametrikTestler"/>
+        <method signature="AeParametrikTestler.dd02_aramaSonucDonmez(java.lang.String,java.util.Map)[pri:0, instance:com.furkantopal.api.tests.ae.AeParametrikTestler@4dcbae55]" name="dd02_aramaSonucDonmez" class="com.furkantopal.api.tests.ae.AeParametrikTestler"/>
+        <method signature="AeUrunTestleri.aeN01_urunListesineYanlisMetot()[pri:0, instance:com.furkantopal.api.tests.ae.AeUrunTestleri@4a9860]" name="aeN01_urunListesineYanlisMetot" class="com.furkantopal.api.tests.ae.AeUrunTestleri"/>
+        <method signature="AeUrunTestleri.aeN02_markaListesineYanlisMetot()[pri:0, instance:com.furkantopal.api.tests.ae.AeUrunTestleri@4a9860]" name="aeN02_markaListesineYanlisMetot" class="com.furkantopal.api.tests.ae.AeUrunTestleri"/>
+        <method signature="AeUrunTestleri.aeN03_aramaParametresiEksik()[pri:0, instance:com.furkantopal.api.tests.ae.AeUrunTestleri@4a9860]" name="aeN03_aramaParametresiEksik" class="com.furkantopal.api.tests.ae.AeUrunTestleri"/>
+        <method signature="AeUrunTestleri.aeP01_tumUrunlerListelenir()[pri:0, instance:com.furkantopal.api.tests.ae.AeUrunTestleri@4a9860]" name="aeP01_tumUrunlerListelenir" class="com.furkantopal.api.tests.ae.AeUrunTestleri"/>
+        <method signature="AeUrunTestleri.aeP02_tumMarkalarListelenir()[pri:0, instance:com.furkantopal.api.tests.ae.AeUrunTestleri@4a9860]" name="aeP02_tumMarkalarListelenir" class="com.furkantopal.api.tests.ae.AeUrunTestleri"/>
+        <method signature="AeUrunTestleri.aeP03_jeansAramasiBilinenUrunleriDondurur()[pri:0, instance:com.furkantopal.api.tests.ae.AeUrunTestleri@4a9860]" name="aeP03_jeansAramasiBilinenUrunleriDondurur" class="com.furkantopal.api.tests.ae.AeUrunTestleri"/>
+      </group> <!-- ae -->
+      <group name="parametric">
+        <method signature="AeParametrikTestler.dd01_girisBasarili(java.lang.String,java.util.Map)[pri:0, instance:com.furkantopal.api.tests.ae.AeParametrikTestler@4dcbae55]" name="dd01_girisBasarili" class="com.furkantopal.api.tests.ae.AeParametrikTestler"/>
+        <method signature="AeParametrikTestler.dd01_girisBasarisiz(java.lang.String,java.util.Map)[pri:0, instance:com.furkantopal.api.tests.ae.AeParametrikTestler@4dcbae55]" name="dd01_girisBasarisiz" class="com.furkantopal.api.tests.ae.AeParametrikTestler"/>
+        <method signature="AeParametrikTestler.dd02_aramaSonucDoner(java.lang.String,java.util.Map)[pri:0, instance:com.furkantopal.api.tests.ae.AeParametrikTestler@4dcbae55]" name="dd02_aramaSonucDoner" class="com.furkantopal.api.tests.ae.AeParametrikTestler"/>
+        <method signature="AeParametrikTestler.dd02_aramaSonucDonmez(java.lang.String,java.util.Map)[pri:0, instance:com.furkantopal.api.tests.ae.AeParametrikTestler@4dcbae55]" name="dd02_aramaSonucDonmez" class="com.furkantopal.api.tests.ae.AeParametrikTestler"/>
+      </group> <!-- parametric -->
+      <group name="e2e">
+        <method signature="AeE2ETesti.aeE2E_kullaniciYasamDongusu()[pri:0, instance:com.furkantopal.api.tests.ae.AeE2ETesti@6adc5b9c]" name="aeE2E_kullaniciYasamDongusu" class="com.furkantopal.api.tests.ae.AeE2ETesti"/>
+      </group> <!-- e2e -->
+      <group name="positive">
+        <method signature="AeHesapTestleri.aeP06_kullaniciOlusturulur()[pri:0, instance:com.furkantopal.api.tests.ae.AeHesapTestleri@526e8108]" name="aeP06_kullaniciOlusturulur" class="com.furkantopal.api.tests.ae.AeHesapTestleri"/>
+        <method signature="AeHesapTestleri.aeP07_kayitliKullaniciGirisDogrulanir()[pri:0, instance:com.furkantopal.api.tests.ae.AeHesapTestleri@526e8108]" name="aeP07_kayitliKullaniciGirisDogrulanir" class="com.furkantopal.api.tests.ae.AeHesapTestleri"/>
+        <method signature="AeHesapTestleri.aeP08_kullaniciDetayiDoner()[pri:0, instance:com.furkantopal.api.tests.ae.AeHesapTestleri@526e8108]" name="aeP08_kullaniciDetayiDoner" class="com.furkantopal.api.tests.ae.AeHesapTestleri"/>
+        <method signature="AeParametrikTestler.dd01_girisBasarili(java.lang.String,java.util.Map)[pri:0, instance:com.furkantopal.api.tests.ae.AeParametrikTestler@4dcbae55]" name="dd01_girisBasarili" class="com.furkantopal.api.tests.ae.AeParametrikTestler"/>
+        <method signature="AeParametrikTestler.dd02_aramaSonucDoner(java.lang.String,java.util.Map)[pri:0, instance:com.furkantopal.api.tests.ae.AeParametrikTestler@4dcbae55]" name="dd02_aramaSonucDoner" class="com.furkantopal.api.tests.ae.AeParametrikTestler"/>
+        <method signature="AeUrunTestleri.aeP01_tumUrunlerListelenir()[pri:0, instance:com.furkantopal.api.tests.ae.AeUrunTestleri@4a9860]" name="aeP01_tumUrunlerListelenir" class="com.furkantopal.api.tests.ae.AeUrunTestleri"/>
+        <method signature="AeUrunTestleri.aeP02_tumMarkalarListelenir()[pri:0, instance:com.furkantopal.api.tests.ae.AeUrunTestleri@4a9860]" name="aeP02_tumMarkalarListelenir" class="com.furkantopal.api.tests.ae.AeUrunTestleri"/>
+        <method signature="AeUrunTestleri.aeP03_jeansAramasiBilinenUrunleriDondurur()[pri:0, instance:com.furkantopal.api.tests.ae.AeUrunTestleri@4a9860]" name="aeP03_jeansAramasiBilinenUrunleriDondurur" class="com.furkantopal.api.tests.ae.AeUrunTestleri"/>
+      </group> <!-- positive -->
+    </groups>
+    <test started-at="2026-12-08T13:54:05 TRT" name="Tum testler" finished-at="2026-12-08T13:54:42 TRT" duration-ms="37444">
+      <class name="com.furkantopal.api.tests.ae.AeHesapTestleri">
+        <test-method signature="aeN05_girisDogrulamadaEpostaEksik()[pri:0, instance:com.furkantopal.api.tests.ae.AeHesapTestleri@526e8108]" started-at="2026-12-08T13:54:14 TRT" name="aeN05_girisDogrulamadaEpostaEksik" description="AE-N05: verifyLogin&#039;e yalnizca password gonderilir (responseCode 400)" finished-at="2026-12-08T13:54:15 TRT" duration-ms="426" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aeN05_girisDogrulamadaEpostaEksik -->
+        <test-method is-config="true" signature="testVerisiniTemizle()[pri:0, instance:com.furkantopal.api.tests.ae.AeHesapTestleri@526e8108]" started-at="2026-12-08T13:54:15 TRT" name="testVerisiniTemizle" description="Test verisi temizligi" finished-at="2026-12-08T13:54:15 TRT" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testVerisiniTemizle -->
+        <test-method signature="aeN08_kayitliOlmayanKullanici()[pri:0, instance:com.furkantopal.api.tests.ae.AeHesapTestleri@526e8108]" started-at="2026-12-08T13:54:15 TRT" name="aeN08_kayitliOlmayanKullanici" description="AE-N08: Kayitli olmayan e-postayla giris dogrulama (User not found!)" finished-at="2026-12-08T13:54:16 TRT" duration-ms="955" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aeN08_kayitliOlmayanKullanici -->
+        <test-method is-config="true" signature="testVerisiniTemizle()[pri:0, instance:com.furkantopal.api.tests.ae.AeHesapTestleri@526e8108]" started-at="2026-12-08T13:54:16 TRT" name="testVerisiniTemizle" description="Test verisi temizligi" finished-at="2026-12-08T13:54:16 TRT" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testVerisiniTemizle -->
+        <test-method signature="aeN10_ayniEpostaIleIkinciKayit()[pri:0, instance:com.furkantopal.api.tests.ae.AeHesapTestleri@526e8108]" started-at="2026-12-08T13:54:16 TRT" name="aeN10_ayniEpostaIleIkinciKayit" description="AE-N10: Ayni e-postayla ikinci kayit reddedilir (Email already exists!)" finished-at="2026-12-08T13:54:17 TRT" duration-ms="1512" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aeN10_ayniEpostaIleIkinciKayit -->
+        <test-method is-config="true" signature="testVerisiniTemizle()[pri:0, instance:com.furkantopal.api.tests.ae.AeHesapTestleri@526e8108]" started-at="2026-12-08T13:54:17 TRT" name="testVerisiniTemizle" description="Test verisi temizligi" finished-at="2026-12-08T13:54:18 TRT" duration-ms="423" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testVerisiniTemizle -->
+        <test-method signature="aeP06_kullaniciOlusturulur()[pri:0, instance:com.furkantopal.api.tests.ae.AeHesapTestleri@526e8108]" started-at="2026-12-08T13:54:18 TRT" name="aeP06_kullaniciOlusturulur" description="AE-P06: Yeni kullanici olusturulur (responseCode 201, User created!)" finished-at="2026-12-08T13:54:18 TRT" duration-ms="482" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aeP06_kullaniciOlusturulur -->
+        <test-method is-config="true" signature="testVerisiniTemizle()[pri:0, instance:com.furkantopal.api.tests.ae.AeHesapTestleri@526e8108]" started-at="2026-12-08T13:54:18 TRT" name="testVerisiniTemizle" description="Test verisi temizligi" finished-at="2026-12-08T13:54:18 TRT" duration-ms="392" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testVerisiniTemizle -->
+        <test-method signature="aeP07_kayitliKullaniciGirisDogrulanir()[pri:0, instance:com.furkantopal.api.tests.ae.AeHesapTestleri@526e8108]" started-at="2026-12-08T13:54:18 TRT" name="aeP07_kayitliKullaniciGirisDogrulanir" description="AE-P07: Kayitli kullanicinin e-posta ve sifresi dogrulanir (User exists!)" finished-at="2026-12-08T13:54:20 TRT" duration-ms="1778" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aeP07_kayitliKullaniciGirisDogrulanir -->
+        <test-method is-config="true" signature="testVerisiniTemizle()[pri:0, instance:com.furkantopal.api.tests.ae.AeHesapTestleri@526e8108]" started-at="2026-12-08T13:54:20 TRT" name="testVerisiniTemizle" description="Test verisi temizligi" finished-at="2026-12-08T13:54:21 TRT" duration-ms="1014" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testVerisiniTemizle -->
+        <test-method signature="aeP08_kullaniciDetayiDoner()[pri:0, instance:com.furkantopal.api.tests.ae.AeHesapTestleri@526e8108]" started-at="2026-12-08T13:54:21 TRT" name="aeP08_kullaniciDetayiDoner" description="AE-P08: E-postaya gore kullanici detayi doner; e-posta ve ad gonderilenle ayni" finished-at="2026-12-08T13:54:23 TRT" duration-ms="1489" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aeP08_kullaniciDetayiDoner -->
+        <test-method is-config="true" signature="testVerisiniTemizle()[pri:0, instance:com.furkantopal.api.tests.ae.AeHesapTestleri@526e8108]" started-at="2026-12-08T13:54:23 TRT" name="testVerisiniTemizle" description="Test verisi temizligi" finished-at="2026-12-08T13:54:23 TRT" duration-ms="694" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testVerisiniTemizle -->
+      </class> <!-- com.furkantopal.api.tests.ae.AeHesapTestleri -->
+      <class name="com.furkantopal.api.tests.ae.AeUrunTestleri">
+        <test-method signature="aeN01_urunListesineYanlisMetot()[pri:0, instance:com.furkantopal.api.tests.ae.AeUrunTestleri@4a9860]" started-at="2026-12-08T13:54:35 TRT" name="aeN01_urunListesineYanlisMetot" description="AE-N01: productsList&#039;e POST desteklenmez (responseCode 405)" finished-at="2026-12-08T13:54:36 TRT" duration-ms="960" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aeN01_urunListesineYanlisMetot -->
+        <test-method signature="aeN02_markaListesineYanlisMetot()[pri:0, instance:com.furkantopal.api.tests.ae.AeUrunTestleri@4a9860]" started-at="2026-12-08T13:54:36 TRT" name="aeN02_markaListesineYanlisMetot" description="AE-N02: brandsList&#039;e PUT desteklenmez (responseCode 405)" finished-at="2026-12-08T13:54:37 TRT" duration-ms="1196" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aeN02_markaListesineYanlisMetot -->
+        <test-method signature="aeN03_aramaParametresiEksik()[pri:0, instance:com.furkantopal.api.tests.ae.AeUrunTestleri@4a9860]" started-at="2026-12-08T13:54:37 TRT" name="aeN03_aramaParametresiEksik" description="AE-N03: search_product parametresi olmadan arama (responseCode 400)" finished-at="2026-12-08T13:54:38 TRT" duration-ms="1438" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aeN03_aramaParametresiEksik -->
+        <test-method signature="aeP01_tumUrunlerListelenir()[pri:0, instance:com.furkantopal.api.tests.ae.AeUrunTestleri@4a9860]" started-at="2026-12-08T13:54:38 TRT" name="aeP01_tumUrunlerListelenir" description="AE-P01: Tum urunler listelenir; her urunde id, name, price, brand ve category var" finished-at="2026-12-08T13:54:40 TRT" duration-ms="1798" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aeP01_tumUrunlerListelenir -->
+        <test-method signature="aeP02_tumMarkalarListelenir()[pri:0, instance:com.furkantopal.api.tests.ae.AeUrunTestleri@4a9860]" started-at="2026-12-08T13:54:40 TRT" name="aeP02_tumMarkalarListelenir" description="AE-P02: Tum markalar listelenir; brands bos olmayan bir dizi" finished-at="2026-12-08T13:54:41 TRT" duration-ms="1073" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aeP02_tumMarkalarListelenir -->
+        <test-method signature="aeP03_jeansAramasiBilinenUrunleriDondurur()[pri:0, instance:com.furkantopal.api.tests.ae.AeUrunTestleri@4a9860]" started-at="2026-12-08T13:54:41 TRT" name="aeP03_jeansAramasiBilinenUrunleriDondurur" description="AE-P03: &#039;jeans&#039; aramasi bilinen uc jeans urununu dondurur" finished-at="2026-12-08T13:54:42 TRT" duration-ms="1004" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aeP03_jeansAramasiBilinenUrunleriDondurur -->
+      </class> <!-- com.furkantopal.api.tests.ae.AeUrunTestleri -->
+      <class name="com.furkantopal.api.tests.ae.AeE2ETesti">
+        <test-method signature="aeE2E_kullaniciYasamDongusu()[pri:0, instance:com.furkantopal.api.tests.ae.AeE2ETesti@6adc5b9c]" started-at="2026-12-08T13:54:05 TRT" name="aeE2E_kullaniciYasamDongusu" description="AE-E2E: olustur, giris, detay, guncelle, guncellemeyi dogrula, sil, silindigini dogrula" finished-at="2026-12-08T13:54:14 TRT" duration-ms="9217" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aeE2E_kullaniciYasamDongusu -->
+        <test-method is-config="true" signature="testVerisiniTemizle()[pri:0, instance:com.furkantopal.api.tests.ae.AeE2ETesti@6adc5b9c]" started-at="2026-12-08T13:54:14 TRT" name="testVerisiniTemizle" description="Test verisi temizligi" finished-at="2026-12-08T13:54:14 TRT" duration-ms="16" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testVerisiniTemizle -->
+      </class> <!-- com.furkantopal.api.tests.ae.AeE2ETesti -->
+      <class name="com.furkantopal.api.tests.ae.AeParametrikTestler">
+        <test-method is-config="true" signature="kullaniciOlustur()[pri:0, instance:com.furkantopal.api.tests.ae.AeParametrikTestler@4dcbae55]" started-at="2026-12-08T13:54:23 TRT" name="kullaniciOlustur" description="DD-01 on kosulu: giris testleri icin kullanici olustur" finished-at="2026-12-08T13:54:24 TRT" duration-ms="395" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- kullaniciOlustur -->
+        <test-method signature="dd01_girisBasarili(java.lang.String,java.util.Map)[pri:0, instance:com.furkantopal.api.tests.ae.AeParametrikTestler@4dcbae55]" started-at="2026-12-08T13:54:24 TRT" name="dd01_girisBasarili" description="DD-01: verifyLogin, beklenen sonucu basarili olan satirlar (dd-login.csv)" data-provider="basariliGiris" finished-at="2026-12-08T13:54:25 TRT" duration-ms="921" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[gecerli bilgiler]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[{senaryo=gecerli bilgiler, email=<GECERLI_EMAIL>, password=<GECERLI_SIFRE>, beklenenSonuc=basarili, beklenenKod=200, beklenenMesaj=User exists!, kaynak=DOK}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- dd01_girisBasarili -->
+        <test-method signature="dd01_girisBasarisiz(java.lang.String,java.util.Map)[pri:0, instance:com.furkantopal.api.tests.ae.AeParametrikTestler@4dcbae55]" started-at="2026-12-08T13:54:25 TRT" name="dd01_girisBasarisiz" description="DD-01: verifyLogin, beklenen sonucu basarisiz olan satirlar (dd-login.csv)" data-provider="basarisizGiris" finished-at="2026-12-08T13:54:26 TRT" duration-ms="920" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[hatali sifre]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[{senaryo=hatali sifre, email=<GECERLI_EMAIL>, password=YanlisSifre123, beklenenSonuc=basarisiz, beklenenKod=404, beklenenMesaj=User not found!, kaynak=CIK (API 10)}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- dd01_girisBasarisiz -->
+        <test-method signature="dd01_girisBasarisiz(java.lang.String,java.util.Map)[pri:0, instance:com.furkantopal.api.tests.ae.AeParametrikTestler@4dcbae55]" started-at="2026-12-08T13:54:26 TRT" name="dd01_girisBasarisiz" description="DD-01: verifyLogin, beklenen sonucu basarisiz olan satirlar (dd-login.csv)" data-provider="basarisizGiris" finished-at="2026-12-08T13:54:27 TRT" duration-ms="1183" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[gecersiz e-posta formati]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[{senaryo=gecersiz e-posta formati, email=gecersiz-eposta, password=Test123, beklenenSonuc=basarisiz, beklenenKod=404, beklenenMesaj=User not found!, kaynak=CIK (API 10)}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- dd01_girisBasarisiz -->
+        <test-method signature="dd01_girisBasarisiz(java.lang.String,java.util.Map)[pri:0, instance:com.furkantopal.api.tests.ae.AeParametrikTestler@4dcbae55]" started-at="2026-12-08T13:54:27 TRT" name="dd01_girisBasarisiz" description="DD-01: verifyLogin, beklenen sonucu basarisiz olan satirlar (dd-login.csv)" data-provider="basarisizGiris" finished-at="2026-12-08T13:54:27 TRT" duration-ms="431" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[bos e-posta]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[{senaryo=bos e-posta, email=, password=<GECERLI_SIFRE>, beklenenSonuc=basarisiz, beklenenKod=404, beklenenMesaj=User not found!, kaynak=CIK (API 10)}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- dd01_girisBasarisiz -->
+        <test-method signature="dd01_girisBasarisiz(java.lang.String,java.util.Map)[pri:0, instance:com.furkantopal.api.tests.ae.AeParametrikTestler@4dcbae55]" started-at="2026-12-08T13:54:27 TRT" name="dd01_girisBasarisiz" description="DD-01: verifyLogin, beklenen sonucu basarisiz olan satirlar (dd-login.csv)" data-provider="basarisizGiris" finished-at="2026-12-08T13:54:28 TRT" duration-ms="945" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[bos sifre]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[{senaryo=bos sifre, email=<GECERLI_EMAIL>, password=, beklenenSonuc=basarisiz, beklenenKod=404, beklenenMesaj=User not found!, kaynak=CIK (API 10)}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- dd01_girisBasarisiz -->
+        <test-method signature="dd01_girisBasarisiz(java.lang.String,java.util.Map)[pri:0, instance:com.furkantopal.api.tests.ae.AeParametrikTestler@4dcbae55]" started-at="2026-12-08T13:54:28 TRT" name="dd01_girisBasarisiz" description="DD-01: verifyLogin, beklenen sonucu basarisiz olan satirlar (dd-login.csv)" data-provider="basarisizGiris" finished-at="2026-12-08T13:54:29 TRT" duration-ms="888" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[ikisi de bos]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[{senaryo=ikisi de bos, email=, password=, beklenenSonuc=basarisiz, beklenenKod=404, beklenenMesaj=User not found!, kaynak=CIK (API 10)}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- dd01_girisBasarisiz -->
+        <test-method signature="dd02_aramaSonucDoner(java.lang.String,java.util.Map)[pri:0, instance:com.furkantopal.api.tests.ae.AeParametrikTestler@4dcbae55]" started-at="2026-12-08T13:54:30 TRT" name="dd02_aramaSonucDoner" description="DD-02: searchProduct, sonuc donmesi beklenen aramalar (dd-search.json)" data-provider="sonucluArama" finished-at="2026-12-08T13:54:31 TRT" duration-ms="934" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[var olan urun - jeans]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[{senaryo=var olan urun - jeans, aramaKelimesi=jeans, beklenenKod=200, sonucBos=false, kaynak=DOK + MAN (PROD-003)}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- dd02_aramaSonucDoner -->
+        <test-method signature="dd02_aramaSonucDoner(java.lang.String,java.util.Map)[pri:0, instance:com.furkantopal.api.tests.ae.AeParametrikTestler@4dcbae55]" started-at="2026-12-08T13:54:31 TRT" name="dd02_aramaSonucDoner" description="DD-02: searchProduct, sonuc donmesi beklenen aramalar (dd-search.json)" data-provider="sonucluArama" finished-at="2026-12-08T13:54:31 TRT" duration-ms="875" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[buyuk harf - JEANS]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[{senaryo=buyuk harf - JEANS, aramaKelimesi=JEANS, beklenenKod=200, sonucBos=false, kaynak=MAN (PROD-004)}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- dd02_aramaSonucDoner -->
+        <test-method signature="dd02_aramaSonucDoner(java.lang.String,java.util.Map)[pri:0, instance:com.furkantopal.api.tests.ae.AeParametrikTestler@4dcbae55]" started-at="2026-12-08T13:54:31 TRT" name="dd02_aramaSonucDoner" description="DD-02: searchProduct, sonuc donmesi beklenen aramalar (dd-search.json)" data-provider="sonucluArama" finished-at="2026-12-08T13:54:32 TRT" duration-ms="442" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[kismi kelime - top]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[{senaryo=kismi kelime - top, aramaKelimesi=top, beklenenKod=200, sonucBos=false, kaynak=MAN (PROD-005)}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- dd02_aramaSonucDoner -->
+        <test-method signature="dd02_aramaSonucDoner(java.lang.String,java.util.Map)[pri:0, instance:com.furkantopal.api.tests.ae.AeParametrikTestler@4dcbae55]" started-at="2026-12-08T13:54:32 TRT" name="dd02_aramaSonucDoner" description="DD-02: searchProduct, sonuc donmesi beklenen aramalar (dd-search.json)" data-provider="sonucluArama" finished-at="2026-12-08T13:54:33 TRT" duration-ms="948" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[dokumandaki ornek - tshirt]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[{senaryo=dokumandaki ornek - tshirt, aramaKelimesi=tshirt, beklenenKod=200, sonucBos=false, kaynak=DOK}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- dd02_aramaSonucDoner -->
+        <test-method signature="dd02_aramaSonucDonmez(java.lang.String,java.util.Map)[pri:0, instance:com.furkantopal.api.tests.ae.AeParametrikTestler@4dcbae55]" started-at="2026-12-08T13:54:33 TRT" name="dd02_aramaSonucDonmez" description="DD-02: searchProduct, sonuc donmemesi beklenen aramalar (dd-search.json)" data-provider="sonucsuzArama" finished-at="2026-12-08T13:54:34 TRT" duration-ms="969" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[olmayan urun - asdasd]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[{senaryo=olmayan urun - asdasd, aramaKelimesi=asdasd, beklenenKod=200, sonucBos=true, kaynak=MAN (PROD-006)}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- dd02_aramaSonucDonmez -->
+        <test-method is-config="true" signature="kullaniciyiSil()[pri:0, instance:com.furkantopal.api.tests.ae.AeParametrikTestler@4dcbae55]" started-at="2026-12-08T13:54:34 TRT" name="kullaniciyiSil" description="DD-01 temizligi: kullaniciyi sil ve silindigini dogrula" finished-at="2026-12-08T13:54:35 TRT" duration-ms="829" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- kullaniciyiSil -->
+      </class> <!-- com.furkantopal.api.tests.ae.AeParametrikTestler -->
+    </test> <!-- Tum testler -->
+  </suite> <!-- API Otomasyon -->
+</testng-results>

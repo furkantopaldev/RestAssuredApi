@@ -23,6 +23,9 @@
 
         <!-- Varsayilan ortam profili (komut satirindan -Denv=... ile degistirilebilir) -->
         <env>test</env>
+        <!-- Bagimsizlik kontrolu: -Dsira=karisik testleri karisik sirada calistirir; -Dtohum ile sira tekrarlanir -->
+        <sira>normal</sira>
+        <tohum></tohum>
     </properties>
 
     <dependencies>
@@ -69,6 +72,10 @@
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-compiler-plugin</artifactId>
                 <version>3.13.0</version>
+                <configuration>
+                    <!-- Parametre adlarini derlenmis koda yazar; raporlarda "arg0" yerine "senaryo" gorunmesi icin -->
+                    <parameters>true</parameters>
+                </configuration>
             </plugin>
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
@@ -86,6 +93,8 @@
                     <argLine>-Duser.language=en -Duser.country=US -javaagent:"${settings.localRepository}/org/aspectj/aspectjweaver/${aspectj.version}/aspectjweaver-${aspectj.version}.jar"</argLine>
                     <systemPropertyVariables>
                         <env>${env}</env>
+                        <sira>${sira}</sira>
+                        <tohum>${tohum}</tohum>
                         <allure.results.directory>${project.build.directory}/allure-results</allure.results.directory>
                     </systemPropertyVariables>
                 </configuration>
@@ -96,6 +105,45 @@
                         <version>${aspectj.version}</version>
                     </dependency>
                 </dependencies>
+            </plugin>
+            <!-- Allure kategorileri: categories.json raporun okudugu allure-results klasorune kopyalanir.
+                 Testlerden once calisir; mvn clean target'i silse de her kosuda yeniden kopyalanir. -->
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-resources-plugin</artifactId>
+                <version>3.3.1</version>
+                <executions>
+                    <execution>
+                        <id>allure-kategorileri</id>
+                        <phase>generate-test-resources</phase>
+                        <goals>
+                            <goal>copy-resources</goal>
+                        </goals>
+                        <configuration>
+                            <outputDirectory>${project.build.directory}/allure-results</outputDirectory>
+                            <resources>
+                                <resource>
+                                    <directory>src/test/resources/allure</directory>
+                                    <includes>
+                                        <include>categories.json</include>
+                                    </includes>
+                                </resource>
+                            </resources>
+                        </configuration>
+                    </execution>
+                </executions>
+            </plugin>
+            <!-- Allure raporu: mvn allure:serve (raporu uretir ve tarayicida acar)
+                 veya mvn allure:report (target/site/allure-maven-plugin altina uretir).
+                 Allure komut satiri araci ayrica kurulmaz; eklenti reportVersion surumunu indirir. -->
+            <plugin>
+                <groupId>io.qameta.allure</groupId>
+                <artifactId>allure-maven</artifactId>
+                <version>2.12.0</version>
+                <configuration>
+                    <reportVersion>2.29.0</reportVersion>
+                    <resultsDirectory>allure-results</resultsDirectory>
+                </configuration>
             </plugin>
         </plugins>
     </build>

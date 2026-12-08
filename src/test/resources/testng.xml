@@ -2,6 +2,10 @@
 <!-- configfailurepolicy="continue": bir testin temizligi (@AfterMethod) hata verirse
      sonraki testler atlanmaz, calismaya devam eder. Temizlik hatasi raporda ayrica gorunur. -->
 <suite name="API Otomasyon" configfailurepolicy="continue">
+    <listeners>
+        <!-- Yalnizca -Dsira=karisik verilirse test sirasini karistirir (bagimsizlik kontrolu). -->
+        <listener class-name="com.furkantopal.api.support.KarisikSiraDinleyicisi"/>
+    </listeners>
     <test name="Tum testler">
         <packages>
             <package name="com.furkantopal.api.*"/>

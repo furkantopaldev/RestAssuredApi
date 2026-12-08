@@ -5,6 +5,7 @@ import com.furkantopal.api.support.AeKullanici;
 import com.furkantopal.api.support.Temizlik;
 import com.furkantopal.api.support.VeriOkuyucu;
 import com.furkantopal.api.support.YanitOkuyucu;
+import io.qameta.allure.Allure;
 import io.restassured.path.json.JsonPath;
 import io.restassured.response.Response;
 import org.testng.annotations.AfterClass;
@@ -41,7 +42,9 @@ public class AeParametrikTestler {
     private final Temizlik sinifTemizligi = new Temizlik();
     private AeKullanici kullanici;
 
-    @BeforeClass(description = "DD-01 on kosulu: giris testleri icin kullanici olustur")
+    // alwaysRun: -Dgroups=positive / negative ile kosuda da calissin (gruba ait olmayan config metotlari
+    // grup filtresinde varsayilan olarak atlanir; o zaman DD-01 kullanicisi olusmazdi).
+    @BeforeClass(alwaysRun = true, description = "DD-01 on kosulu: giris testleri icin kullanici olustur")
     public void kullaniciOlustur() {
         AeKullanici yeni = AeKullanici.yeni();
         Object kod = YanitOkuyucu.json(ae.hesapOlustur(yeni.alanlar())).get("responseCode");
@@ -58,6 +61,15 @@ public class AeParametrikTestler {
     @AfterClass(alwaysRun = true, description = "DD-01 temizligi: kullaniciyi sil ve silindigini dogrula")
     public void kullaniciyiSil() {
         sinifTemizligi.calistir();
+    }
+
+    /**
+     * Allure'da her kombinasyonun liste satirinda kendi adiyla gorunmesi icin (odev: "her kombinasyon
+     * raporda ayirt edilebilmeli"). Varsayilan olarak tum satirlar ayni metot aciklamasiyla gorunuyordu;
+     * senaryo yalnizca detaydaki parametrelerde (arg0) okunabiliyordu.
+     */
+    private static void raporAdiniBelirle(String ad) {
+        Allure.getLifecycle().updateTestCase(test -> test.setName(ad));
     }
 
     // ---------- DD-01: verifyLogin ----------
@@ -85,6 +97,7 @@ public class AeParametrikTestler {
     }
 
     private void girisSatiriniDogrula(String senaryo, Map<String, String> satir) {
+        raporAdiniBelirle("DD-01 [" + senaryo + "]: verifyLogin");
         // Form alanlarinin ikisi de her satirda gonderilir; bos hucre bos deger olarak gider (Postman'deki gibi).
         String eposta = yerTutucuDoldur((String) VeriOkuyucu.zorunlu(satir, "email"));
         String sifre = yerTutucuDoldur((String) VeriOkuyucu.zorunlu(satir, "password"));
@@ -132,6 +145,7 @@ public class AeParametrikTestler {
     }
 
     private void aramaSatiriniDogrula(String senaryo, Map<String, Object> satir) {
+        raporAdiniBelirle("DD-02 [" + senaryo + "]: searchProduct");
         String kelime = (String) VeriOkuyucu.zorunlu(satir, "aramaKelimesi");
         int beklenenKod = (Integer) VeriOkuyucu.zorunlu(satir, "beklenenKod");
         boolean sonucBos = (Boolean) VeriOkuyucu.zorunlu(satir, "sonucBos");

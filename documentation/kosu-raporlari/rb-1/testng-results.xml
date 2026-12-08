@@ -1,0 +1,249 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="14" passed="12" failed="2" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-12-08T13:57:06 TRT" name="API Otomasyon" finished-at="2026-12-08T13:57:29 TRT" duration-ms="22697">
+    <groups>
+      <group name="rb">
+        <method signature="RbE2ETesti.rbE2E_rezervasyonYasamDongusu()[pri:0, instance:com.furkantopal.api.tests.rb.RbE2ETesti@1e225820]" name="rbE2E_rezervasyonYasamDongusu" class="com.furkantopal.api.tests.rb.RbE2ETesti"/>
+        <method signature="RbRezervasyonTestleri.rbN03_yetkisizGuncellemeReddedilir()[pri:0, instance:com.furkantopal.api.tests.rb.RbRezervasyonTestleri@3a00b15d]" name="rbN03_yetkisizGuncellemeReddedilir" class="com.furkantopal.api.tests.rb.RbRezervasyonTestleri"/>
+        <method signature="RbRezervasyonTestleri.rbN04_gecersizTokenIleGuncellemeReddedilir()[pri:0, instance:com.furkantopal.api.tests.rb.RbRezervasyonTestleri@3a00b15d]" name="rbN04_gecersizTokenIleGuncellemeReddedilir" class="com.furkantopal.api.tests.rb.RbRezervasyonTestleri"/>
+        <method signature="RbRezervasyonTestleri.rbN07_silinmisRezervasyonBulunamaz()[pri:0, instance:com.furkantopal.api.tests.rb.RbRezervasyonTestleri@3a00b15d]" name="rbN07_silinmisRezervasyonBulunamaz" class="com.furkantopal.api.tests.rb.RbRezervasyonTestleri"/>
+        <method signature="RbRezervasyonTestleri.rbN08_sayiOlmayanIdBulunamaz()[pri:0, instance:com.furkantopal.api.tests.rb.RbRezervasyonTestleri@3a00b15d]" name="rbN08_sayiOlmayanIdBulunamaz" class="com.furkantopal.api.tests.rb.RbRezervasyonTestleri"/>
+        <method signature="RbRezervasyonTestleri.rbN09_firstnameEksikReddedilir()[pri:0, instance:com.furkantopal.api.tests.rb.RbRezervasyonTestleri@3a00b15d]" name="rbN09_firstnameEksikReddedilir" class="com.furkantopal.api.tests.rb.RbRezervasyonTestleri"/>
+        <method signature="RbRezervasyonTestleri.rbN10_gecersizTotalpriceReddedilir()[pri:0, instance:com.furkantopal.api.tests.rb.RbRezervasyonTestleri@3a00b15d]" name="rbN10_gecersizTotalpriceReddedilir" class="com.furkantopal.api.tests.rb.RbRezervasyonTestleri"/>
+        <method signature="RbRezervasyonTestleri.rbP03_rezervasyonIdleriListelenir()[pri:0, instance:com.furkantopal.api.tests.rb.RbRezervasyonTestleri@3a00b15d]" name="rbP03_rezervasyonIdleriListelenir" class="com.furkantopal.api.tests.rb.RbRezervasyonTestleri"/>
+        <method signature="RbRezervasyonTestleri.rbP05_rezervasyonOlusturulur()[pri:0, instance:com.furkantopal.api.tests.rb.RbRezervasyonTestleri@3a00b15d]" name="rbP05_rezervasyonOlusturulur" class="com.furkantopal.api.tests.rb.RbRezervasyonTestleri"/>
+        <method signature="RbRezervasyonTestleri.rbP06_rezervasyonIdIleGetirilir()[pri:0, instance:com.furkantopal.api.tests.rb.RbRezervasyonTestleri@3a00b15d]" name="rbP06_rezervasyonIdIleGetirilir" class="com.furkantopal.api.tests.rb.RbRezervasyonTestleri"/>
+        <method signature="RbRezervasyonTestleri.rbP07_rezervasyonTokenIleGuncellenir()[pri:0, instance:com.furkantopal.api.tests.rb.RbRezervasyonTestleri@3a00b15d]" name="rbP07_rezervasyonTokenIleGuncellenir" class="com.furkantopal.api.tests.rb.RbRezervasyonTestleri"/>
+        <method signature="RbTemelTestler.rbN01_yanlisSifreIleTokenAlinamaz()[pri:0, instance:com.furkantopal.api.tests.rb.RbTemelTestler@36ef1d65]" name="rbN01_yanlisSifreIleTokenAlinamaz" class="com.furkantopal.api.tests.rb.RbTemelTestler"/>
+        <method signature="RbTemelTestler.rbP01_pingCalisiyor()[pri:0, instance:com.furkantopal.api.tests.rb.RbTemelTestler@36ef1d65]" name="rbP01_pingCalisiyor" class="com.furkantopal.api.tests.rb.RbTemelTestler"/>
+        <method signature="RbTemelTestler.rbP02_tokenAlinir()[pri:0, instance:com.furkantopal.api.tests.rb.RbTemelTestler@36ef1d65]" name="rbP02_tokenAlinir" class="com.furkantopal.api.tests.rb.RbTemelTestler"/>
+      </group> <!-- rb -->
+      <group name="negative">
+        <method signature="RbRezervasyonTestleri.rbN03_yetkisizGuncellemeReddedilir()[pri:0, instance:com.furkantopal.api.tests.rb.RbRezervasyonTestleri@3a00b15d]" name="rbN03_yetkisizGuncellemeReddedilir" class="com.furkantopal.api.tests.rb.RbRezervasyonTestleri"/>
+        <method signature="RbRezervasyonTestleri.rbN04_gecersizTokenIleGuncellemeReddedilir()[pri:0, instance:com.furkantopal.api.tests.rb.RbRezervasyonTestleri@3a00b15d]" name="rbN04_gecersizTokenIleGuncellemeReddedilir" class="com.furkantopal.api.tests.rb.RbRezervasyonTestleri"/>
+        <method signature="RbRezervasyonTestleri.rbN07_silinmisRezervasyonBulunamaz()[pri:0, instance:com.furkantopal.api.tests.rb.RbRezervasyonTestleri@3a00b15d]" name="rbN07_silinmisRezervasyonBulunamaz" class="com.furkantopal.api.tests.rb.RbRezervasyonTestleri"/>
+        <method signature="RbRezervasyonTestleri.rbN08_sayiOlmayanIdBulunamaz()[pri:0, instance:com.furkantopal.api.tests.rb.RbRezervasyonTestleri@3a00b15d]" name="rbN08_sayiOlmayanIdBulunamaz" class="com.furkantopal.api.tests.rb.RbRezervasyonTestleri"/>
+        <method signature="RbRezervasyonTestleri.rbN09_firstnameEksikReddedilir()[pri:0, instance:com.furkantopal.api.tests.rb.RbRezervasyonTestleri@3a00b15d]" name="rbN09_firstnameEksikReddedilir" class="com.furkantopal.api.tests.rb.RbRezervasyonTestleri"/>
+        <method signature="RbRezervasyonTestleri.rbN10_gecersizTotalpriceReddedilir()[pri:0, instance:com.furkantopal.api.tests.rb.RbRezervasyonTestleri@3a00b15d]" name="rbN10_gecersizTotalpriceReddedilir" class="com.furkantopal.api.tests.rb.RbRezervasyonTestleri"/>
+        <method signature="RbTemelTestler.rbN01_yanlisSifreIleTokenAlinamaz()[pri:0, instance:com.furkantopal.api.tests.rb.RbTemelTestler@36ef1d65]" name="rbN01_yanlisSifreIleTokenAlinamaz" class="com.furkantopal.api.tests.rb.RbTemelTestler"/>
+      </group> <!-- negative -->
+      <group name="e2e">
+        <method signature="RbE2ETesti.rbE2E_rezervasyonYasamDongusu()[pri:0, instance:com.furkantopal.api.tests.rb.RbE2ETesti@1e225820]" name="rbE2E_rezervasyonYasamDongusu" class="com.furkantopal.api.tests.rb.RbE2ETesti"/>
+      </group> <!-- e2e -->
+      <group name="positive">
+        <method signature="RbRezervasyonTestleri.rbP03_rezervasyonIdleriListelenir()[pri:0, instance:com.furkantopal.api.tests.rb.RbRezervasyonTestleri@3a00b15d]" name="rbP03_rezervasyonIdleriListelenir" class="com.furkantopal.api.tests.rb.RbRezervasyonTestleri"/>
+        <method signature="RbRezervasyonTestleri.rbP05_rezervasyonOlusturulur()[pri:0, instance:com.furkantopal.api.tests.rb.RbRezervasyonTestleri@3a00b15d]" name="rbP05_rezervasyonOlusturulur" class="com.furkantopal.api.tests.rb.RbRezervasyonTestleri"/>
+        <method signature="RbRezervasyonTestleri.rbP06_rezervasyonIdIleGetirilir()[pri:0, instance:com.furkantopal.api.tests.rb.RbRezervasyonTestleri@3a00b15d]" name="rbP06_rezervasyonIdIleGetirilir" class="com.furkantopal.api.tests.rb.RbRezervasyonTestleri"/>
+        <method signature="RbRezervasyonTestleri.rbP07_rezervasyonTokenIleGuncellenir()[pri:0, instance:com.furkantopal.api.tests.rb.RbRezervasyonTestleri@3a00b15d]" name="rbP07_rezervasyonTokenIleGuncellenir" class="com.furkantopal.api.tests.rb.RbRezervasyonTestleri"/>
+        <method signature="RbTemelTestler.rbP01_pingCalisiyor()[pri:0, instance:com.furkantopal.api.tests.rb.RbTemelTestler@36ef1d65]" name="rbP01_pingCalisiyor" class="com.furkantopal.api.tests.rb.RbTemelTestler"/>
+        <method signature="RbTemelTestler.rbP02_tokenAlinir()[pri:0, instance:com.furkantopal.api.tests.rb.RbTemelTestler@36ef1d65]" name="rbP02_tokenAlinir" class="com.furkantopal.api.tests.rb.RbTemelTestler"/>
+      </group> <!-- positive -->
+    </groups>
+    <test started-at="2026-12-08T13:57:06 TRT" name="Tum testler" finished-at="2026-12-08T13:57:29 TRT" duration-ms="22697">
+      <class name="com.furkantopal.api.tests.rb.RbRezervasyonTestleri">
+        <test-method signature="rbN03_yetkisizGuncellemeReddedilir()[pri:0, instance:com.furkantopal.api.tests.rb.RbRezervasyonTestleri@3a00b15d]" started-at="2026-12-08T13:57:15 TRT" name="rbN03_yetkisizGuncellemeReddedilir" description="RB-N03: Yetki header&#039;i olmadan PUT reddedilir (403 Forbidden); kayit degismez" finished-at="2026-12-08T13:57:16 TRT" duration-ms="1326" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- rbN03_yetkisizGuncellemeReddedilir -->
+        <test-method is-config="true" signature="testVerisiniTemizle()[pri:0, instance:com.furkantopal.api.tests.rb.RbRezervasyonTestleri@3a00b15d]" started-at="2026-12-08T13:57:16 TRT" name="testVerisiniTemizle" description="Test verisi temizligi" finished-at="2026-12-08T13:57:16 TRT" duration-ms="435" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testVerisiniTemizle -->
+        <test-method signature="rbN04_gecersizTokenIleGuncellemeReddedilir()[pri:0, instance:com.furkantopal.api.tests.rb.RbRezervasyonTestleri@3a00b15d]" started-at="2026-12-08T13:57:16 TRT" name="rbN04_gecersizTokenIleGuncellemeReddedilir" description="RB-N04: Gecersiz token ile PUT reddedilir (403 Forbidden); kayit degismez" finished-at="2026-12-08T13:57:18 TRT" duration-ms="1350" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- rbN04_gecersizTokenIleGuncellemeReddedilir -->
+        <test-method is-config="true" signature="testVerisiniTemizle()[pri:0, instance:com.furkantopal.api.tests.rb.RbRezervasyonTestleri@3a00b15d]" started-at="2026-12-08T13:57:18 TRT" name="testVerisiniTemizle" description="Test verisi temizligi" finished-at="2026-12-08T13:57:18 TRT" duration-ms="438" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testVerisiniTemizle -->
+        <test-method signature="rbN07_silinmisRezervasyonBulunamaz()[pri:0, instance:com.furkantopal.api.tests.rb.RbRezervasyonTestleri@3a00b15d]" started-at="2026-12-08T13:57:18 TRT" name="rbN07_silinmisRezervasyonBulunamaz" description="RB-N07: Silinmis kendi rezervasyonum getirilemez (404 Not Found)" finished-at="2026-12-08T13:57:20 TRT" duration-ms="1322" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- rbN07_silinmisRezervasyonBulunamaz -->
+        <test-method signature="rbN08_sayiOlmayanIdBulunamaz()[pri:0, instance:com.furkantopal.api.tests.rb.RbRezervasyonTestleri@3a00b15d]" started-at="2026-12-08T13:57:20 TRT" name="rbN08_sayiOlmayanIdBulunamaz" description="RB-N08: Sayi olmayan ID ile rezervasyon getirilemez (404 Not Found)" finished-at="2026-12-08T13:57:20 TRT" duration-ms="432" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- rbN08_sayiOlmayanIdBulunamaz -->
+        <test-method is-config="true" signature="testVerisiniTemizle()[pri:0, instance:com.furkantopal.api.tests.rb.RbRezervasyonTestleri@3a00b15d]" started-at="2026-12-08T13:57:20 TRT" name="testVerisiniTemizle" description="Test verisi temizligi" finished-at="2026-12-08T13:57:20 TRT" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testVerisiniTemizle -->
+        <test-method is-config="true" signature="testVerisiniTemizle()[pri:0, instance:com.furkantopal.api.tests.rb.RbRezervasyonTestleri@3a00b15d]" started-at="2026-12-08T13:57:20 TRT" name="testVerisiniTemizle" description="Test verisi temizligi" finished-at="2026-12-08T13:57:20 TRT" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testVerisiniTemizle -->
+        <test-method signature="rbN09_firstnameEksikReddedilir()[pri:0, instance:com.furkantopal.api.tests.rb.RbRezervasyonTestleri@3a00b15d]" started-at="2026-12-08T13:57:20 TRT" name="rbN09_firstnameEksikReddedilir" description="RB-N09: firstname olmadan rezervasyon 400 ile reddedilmeli (BUG-002: 500 donuyor)" finished-at="2026-12-08T13:57:20 TRT" duration-ms="443" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[The following asserts failed:
+Eksik zorunlu alan istemci hatasi (400) olmali; bkz. BUG-002. HTTP kodu expected [400] but found [500]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: The following asserts failed:
+Eksik zorunlu alan istemci hatasi (400) olmali; bkz. BUG-002. HTTP kodu expected [400] but found [500]
+at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:46)
+at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:30)
+at com.furkantopal.api.tests.rb.RbRezervasyonTestleri.rbN09_firstnameEksikReddedilir(RbRezervasyonTestleri.java:140)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- rbN09_firstnameEksikReddedilir -->
+        <test-method is-config="true" signature="testVerisiniTemizle()[pri:0, instance:com.furkantopal.api.tests.rb.RbRezervasyonTestleri@3a00b15d]" started-at="2026-12-08T13:57:20 TRT" name="testVerisiniTemizle" description="Test verisi temizligi" finished-at="2026-12-08T13:57:20 TRT" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testVerisiniTemizle -->
+        <test-method signature="rbN10_gecersizTotalpriceReddedilir()[pri:0, instance:com.furkantopal.api.tests.rb.RbRezervasyonTestleri@3a00b15d]" started-at="2026-12-08T13:57:20 TRT" name="rbN10_gecersizTotalpriceReddedilir" description="RB-N10: totalprice=&#039;abc&#039; ile rezervasyon 400 ile reddedilmeli (BUG-001: olusuyor, fiyat null)" finished-at="2026-12-08T13:57:21 TRT" duration-ms="923" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[The following asserts failed:
+Tipe uymayan totalprice istemci hatasi (400) olmali; bkz. BUG-001. HTTP kodu expected [400] but found [200],
+Rezervasyon olusturulmamali (bookingid olmamali) expected [null] but found [7704],
+Kayit olustuysa kalici totalprice Number olmali; GET ile gelen: null expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: The following asserts failed:
+Tipe uymayan totalprice istemci hatasi (400) olmali; bkz. BUG-001. HTTP kodu expected [400] but found [200],
+Rezervasyon olusturulmamali (bookingid olmamali) expected [null] but found [7704],
+Kayit olustuysa kalici totalprice Number olmali; GET ile gelen: null expected [true] but found [false]
+at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:46)
+at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:30)
+at com.furkantopal.api.tests.rb.RbRezervasyonTestleri.rbN10_gecersizTotalpriceReddedilir(RbRezervasyonTestleri.java:169)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- rbN10_gecersizTotalpriceReddedilir -->
+        <test-method is-config="true" signature="testVerisiniTemizle()[pri:0, instance:com.furkantopal.api.tests.rb.RbRezervasyonTestleri@3a00b15d]" started-at="2026-12-08T13:57:21 TRT" name="testVerisiniTemizle" description="Test verisi temizligi" finished-at="2026-12-08T13:57:22 TRT" duration-ms="435" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testVerisiniTemizle -->
+        <test-method signature="rbP03_rezervasyonIdleriListelenir()[pri:0, instance:com.furkantopal.api.tests.rb.RbRezervasyonTestleri@3a00b15d]" started-at="2026-12-08T13:57:22 TRT" name="rbP03_rezervasyonIdleriListelenir" description="RB-P03: Rezervasyon ID listesi doner; her elemanda integer bookingid (+ JSON Schema)" finished-at="2026-12-08T13:57:24 TRT" duration-ms="1791" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- rbP03_rezervasyonIdleriListelenir -->
+        <test-method is-config="true" signature="testVerisiniTemizle()[pri:0, instance:com.furkantopal.api.tests.rb.RbRezervasyonTestleri@3a00b15d]" started-at="2026-12-08T13:57:24 TRT" name="testVerisiniTemizle" description="Test verisi temizligi" finished-at="2026-12-08T13:57:24 TRT" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testVerisiniTemizle -->
+        <test-method signature="rbP05_rezervasyonOlusturulur()[pri:0, instance:com.furkantopal.api.tests.rb.RbRezervasyonTestleri@3a00b15d]" started-at="2026-12-08T13:57:24 TRT" name="rbP05_rezervasyonOlusturulur" description="RB-P05: Rezervasyon olusturulur; bookingid integer, donen booking gonderilenle ayni" finished-at="2026-12-08T13:57:24 TRT" duration-ms="460" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- rbP05_rezervasyonOlusturulur -->
+        <test-method is-config="true" signature="testVerisiniTemizle()[pri:0, instance:com.furkantopal.api.tests.rb.RbRezervasyonTestleri@3a00b15d]" started-at="2026-12-08T13:57:24 TRT" name="testVerisiniTemizle" description="Test verisi temizligi" finished-at="2026-12-08T13:57:25 TRT" duration-ms="431" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testVerisiniTemizle -->
+        <test-method signature="rbP06_rezervasyonIdIleGetirilir()[pri:0, instance:com.furkantopal.api.tests.rb.RbRezervasyonTestleri@3a00b15d]" started-at="2026-12-08T13:57:25 TRT" name="rbP06_rezervasyonIdIleGetirilir" description="RB-P06: Kendi rezervasyonum ID ile getirilir; alanlar gonderilenle ayni (+ JSON Schema)" finished-at="2026-12-08T13:57:25 TRT" duration-ms="907" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- rbP06_rezervasyonIdIleGetirilir -->
+        <test-method is-config="true" signature="testVerisiniTemizle()[pri:0, instance:com.furkantopal.api.tests.rb.RbRezervasyonTestleri@3a00b15d]" started-at="2026-12-08T13:57:25 TRT" name="testVerisiniTemizle" description="Test verisi temizligi" finished-at="2026-12-08T13:57:26 TRT" duration-ms="444" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testVerisiniTemizle -->
+        <test-method signature="rbP07_rezervasyonTokenIleGuncellenir()[pri:0, instance:com.furkantopal.api.tests.rb.RbRezervasyonTestleri@3a00b15d]" started-at="2026-12-08T13:57:26 TRT" name="rbP07_rezervasyonTokenIleGuncellenir" description="RB-P07: Kendi rezervasyonum Cookie token ile PUT edilir; donen alanlar yeni degerler" finished-at="2026-12-08T13:57:27 TRT" duration-ms="920" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- rbP07_rezervasyonTokenIleGuncellenir -->
+        <test-method is-config="true" signature="testVerisiniTemizle()[pri:0, instance:com.furkantopal.api.tests.rb.RbRezervasyonTestleri@3a00b15d]" started-at="2026-12-08T13:57:27 TRT" name="testVerisiniTemizle" description="Test verisi temizligi" finished-at="2026-12-08T13:57:27 TRT" duration-ms="430" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testVerisiniTemizle -->
+      </class> <!-- com.furkantopal.api.tests.rb.RbRezervasyonTestleri -->
+      <class name="com.furkantopal.api.tests.rb.RbTemelTestler">
+        <test-method signature="rbN01_yanlisSifreIleTokenAlinamaz()[pri:0, instance:com.furkantopal.api.tests.rb.RbTemelTestler@36ef1d65]" started-at="2026-12-08T13:57:27 TRT" name="rbN01_yanlisSifreIleTokenAlinamaz" description="RB-N01: Yanlis sifreyle token alinamaz (HTTP 200, reason Bad credentials; G-13)" finished-at="2026-12-08T13:57:28 TRT" duration-ms="455" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- rbN01_yanlisSifreIleTokenAlinamaz -->
+        <test-method signature="rbP01_pingCalisiyor()[pri:0, instance:com.furkantopal.api.tests.rb.RbTemelTestler@36ef1d65]" started-at="2026-12-08T13:57:28 TRT" name="rbP01_pingCalisiyor" description="RB-P01: Health check 201 Created doner (dokumana gore)" finished-at="2026-12-08T13:57:28 TRT" duration-ms="414" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- rbP01_pingCalisiyor -->
+        <test-method signature="rbP02_tokenAlinir()[pri:0, instance:com.furkantopal.api.tests.rb.RbTemelTestler@36ef1d65]" started-at="2026-12-08T13:57:28 TRT" name="rbP02_tokenAlinir" description="RB-P02: Gecerli kullanici bilgileriyle token alinir" finished-at="2026-12-08T13:57:29 TRT" duration-ms="458" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- rbP02_tokenAlinir -->
+      </class> <!-- com.furkantopal.api.tests.rb.RbTemelTestler -->
+      <class name="com.furkantopal.api.tests.rb.RbE2ETesti">
+        <test-method signature="rbE2E_rezervasyonYasamDongusu()[pri:0, instance:com.furkantopal.api.tests.rb.RbE2ETesti@1e225820]" started-at="2026-12-08T13:57:06 TRT" name="rbE2E_rezervasyonYasamDongusu" description="RB-E2E: token al, olustur, getir, PUT, PATCH, kalicilik, sil, silindigini dogrula" finished-at="2026-12-08T13:57:15 TRT" duration-ms="8537" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- rbE2E_rezervasyonYasamDongusu -->
+        <test-method is-config="true" signature="testVerisiniTemizle()[pri:0, instance:com.furkantopal.api.tests.rb.RbE2ETesti@1e225820]" started-at="2026-12-08T13:57:15 TRT" name="testVerisiniTemizle" description="Test verisi temizligi" finished-at="2026-12-08T13:57:15 TRT" duration-ms="8" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testVerisiniTemizle -->
+      </class> <!-- com.furkantopal.api.tests.rb.RbE2ETesti -->
+    </test> <!-- Tum testler -->
+  </suite> <!-- API Otomasyon -->
+</testng-results>

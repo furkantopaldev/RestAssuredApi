@@ -28,6 +28,7 @@ public class RbTemelTestler {
         httpDurumu(yanit, 201);
         yanitSuresiEsikAltinda(yanit);
         assertEquals(yanit.asString(), "Created", "Body");
+
     }
 
     @Test(groups = {"rb", "positive"},

@@ -33,3 +33,5 @@ Durum sutunu, otomasyon testinin son kosudaki sonucunu gosterir.
 | RB-N08 | Sayi olmayan ID (404) | `RbRezervasyonTestleri.rbN08_sayiOlmayanIdBulunamaz` | rb, negative | - |
 | RB-N09 | firstname eksik, 400 beklenir (BUG-002) | `RbRezervasyonTestleri.rbN09_firstnameEksikReddedilir` | rb, negative | - |
 | RB-N10 | totalprice "abc", 400 beklenir; GET ile kalici durum (BUG-001) | `RbRezervasyonTestleri.rbN10_gecersizTotalpriceReddedilir` | rb, negative | - |
+| AE-E2E (01-07) | Kullanici yasam dongusu | `AeE2ETesti.aeE2E_kullaniciYasamDongusu` | ae, e2e | - |
+| RB-E2E (01-08) | Rezervasyon yasam dongusu | `RbE2ETesti.rbE2E_rezervasyonYasamDongusu` | rb, e2e | - |

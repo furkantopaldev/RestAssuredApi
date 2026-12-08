@@ -1,0 +1,8 @@
+[
+  {
+    "name": "Gerçek defect (BUG-001 / BUG-002)",
+    "description": "Servisin sözleşmeye aykırı davranışı; test mesajında 'bkz. BUG-00x' geçen hatalar.",
+    "matchedStatuses": ["failed"],
+    "messageRegex": "(?s).*bkz\\. BUG-00[12].*"
+  }
+]
