@@ -1,0 +1,671 @@
+﻿[INFO] Scanning for projects...
+[INFO] 
+[INFO] -------------------< com.furkantopal:api-otomasyon >--------------------
+[INFO] Building api-otomasyon 1.0.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] Loaded 24800 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[INFO] Loaded 64 auto-discovered prefixes for remote repository apache.snapshots (prefixes-apache.snapshots.txt)
+[INFO] 
+[INFO] --- clean:3.5.0:clean (default-clean) @ api-otomasyon ---
+[INFO] Deleting C:\Users\furkan.topal\Desktop\ButunProjeler\6_Hafta_API_Otomasyon\target
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ api-otomasyon ---
+[INFO] skip non existing resourceDirectory C:\Users\furkan.topal\Desktop\ButunProjeler\6_Hafta_API_Otomasyon\src\main\resources
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ api-otomasyon ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] --- resources:3.3.1:copy-resources (allure-kategorileri) @ api-otomasyon ---
+[INFO] Copying 1 resource from src\test\resources\allure to target\allure-results
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ api-otomasyon ---
+[INFO] Copying 9 resources from src\test\resources to target\test-classes
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ api-otomasyon ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 25 source files with javac [debug parameters release 17] to target\test-classes
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ api-otomasyon ---
+[INFO] Using auto detected provider org.apache.maven.surefire.testng.TestNGProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running TestSuite
+SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+[HTTP] POST https://restful-booker.herokuapp.com/auth -> 200 (1500 ms)
+HTTP 200 (1500 ms)
+Content-Length: 27
+Content-Type: application/json; charset=utf-8
+Date: Tue, 08 Dec 2026 10:57:07 GMT
+Etag: W/"1b-OAW936J6x9sbv8Xngmbuoay2JYk"
+Nel: {"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}
+Report-To: {"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=Dqs27jpaabU0rENb6ZN3ytqe1rAScGfV7AVFkMXJ%2B7k%3D\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\u0026ts=1796727427"}],"max_age":3600}
+Reporting-Endpoints: heroku-nel="https://nel.heroku.com/reports?s=Dqs27jpaabU0rENb6ZN3ytqe1rAScGfV7AVFkMXJ%2B7k%3D&sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&ts=1796727427"
+Server: Heroku
+Via: 1.1 heroku-router
+X-Powered-By: Express
+
+{"token":"****"}
+[HTTP] POST https://restful-booker.herokuapp.com/booking -> 200 (458 ms)
+HTTP 200 (458 ms)
+Content-Length: 217
+Content-Type: application/json; charset=utf-8
+Date: Tue, 08 Dec 2026 10:57:09 GMT
+Etag: W/"d9-fGk8ILPYMP9upuysdzfWDWDTrYk"
+Nel: {"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}
+Report-To: {"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=gS3M3KPTgOFi8ooEI3OzapZcJ5ss7iuIHtmD%2BiO0vu0%3D\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\u0026ts=1796727429"}],"max_age":3600}
+Reporting-Endpoints: heroku-nel="https://nel.heroku.com/reports?s=gS3M3KPTgOFi8ooEI3OzapZcJ5ss7iuIHtmD%2BiO0vu0%3D&sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&ts=1796727429"
+Server: Heroku
+Via: 1.1 heroku-router
+X-Powered-By: Express
+
+{"bookingid":7613,"booking":{"firstname":"Furkansiac","lastname":"Test17967274311641","totalprice":161,"depositpaid":true,"bookingdates":{"checkin":"2026-12-09","checkout":"2026-12-11"},"additionalneeds":"Breakfast"}}
+[HTTP] GET https://restful-booker.herokuapp.com/booking/7613 -> 200 (446 ms)
+HTTP 200 (446 ms)
+Content-Length: 188
+Content-Type: application/json; charset=utf-8
+Date: Tue, 08 Dec 2026 10:57:10 GMT
+Etag: W/"bc-w0l8/xLxjKHc5ZkXRW+5S7AHe04"
+Nel: {"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}
+Report-To: {"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=JNlAjBy4ehcU4r4bYs9sgI1F8JB2qutLTiPQq7RFIeI%3D\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\u0026ts=1796727430"}],"max_age":3600}
+Reporting-Endpoints: heroku-nel="https://nel.heroku.com/reports?s=JNlAjBy4ehcU4r4bYs9sgI1F8JB2qutLTiPQq7RFIeI%3D&sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&ts=1796727430"
+Server: Heroku
+Via: 1.1 heroku-router
+X-Powered-By: Express
+
+{"firstname":"Furkansiac","lastname":"Test17967274311641","totalprice":161,"depositpaid":true,"bookingdates":{"checkin":"2026-12-09","checkout":"2026-12-11"},"additionalneeds":"Breakfast"}
+[HTTP] PUT https://restful-booker.herokuapp.com/booking/7613 -> 200 (456 ms)
+HTTP 200 (456 ms)
+Content-Length: 188
+Content-Type: application/json; charset=utf-8
+Date: Tue, 08 Dec 2026 10:57:10 GMT
+Etag: W/"bc-n1qOA2wsBWI1miL6HzyNNX0/eSg"
+Nel: {"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}
+Report-To: {"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=JNlAjBy4ehcU4r4bYs9sgI1F8JB2qutLTiPQq7RFIeI%3D\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\u0026ts=1796727430"}],"max_age":3600}
+Reporting-Endpoints: heroku-nel="https://nel.heroku.com/reports?s=JNlAjBy4ehcU4r4bYs9sgI1F8JB2qutLTiPQq7RFIeI%3D&sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&ts=1796727430"
+Server: Heroku
+Via: 1.1 heroku-router
+X-Powered-By: Express
+
+{"firstname":"Furkanmqbu","lastname":"Test17967274322292","totalprice":337,"depositpaid":true,"bookingdates":{"checkin":"2026-12-09","checkout":"2026-12-11"},"additionalneeds":"Breakfast"}
+[HTTP] PATCH https://restful-booker.herokuapp.com/booking/7613 -> 200 (427 ms)
+HTTP 200 (427 ms)
+Content-Length: 188
+Content-Type: application/json; charset=utf-8
+Date: Tue, 08 Dec 2026 10:57:11 GMT
+Etag: W/"bc-QNR+knMkj+z9BoPZjImTo+7tRoM"
+Nel: {"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}
+Report-To: {"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=7TK%2BNvUqqX5cDlMUtCowiz5nDTNCPdVIFzgVxEe%2BawM%3D\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\u0026ts=1796727431"}],"max_age":3600}
+Reporting-Endpoints: heroku-nel="https://nel.heroku.com/reports?s=7TK%2BNvUqqX5cDlMUtCowiz5nDTNCPdVIFzgVxEe%2BawM%3D&sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&ts=1796727431"
+Server: Heroku
+Via: 1.1 heroku-router
+X-Powered-By: Express
+
+{"firstname":"Patchijlqb","lastname":"Test17967274322292","totalprice":387,"depositpaid":true,"bookingdates":{"checkin":"2026-12-09","checkout":"2026-12-11"},"additionalneeds":"Breakfast"}
+[HTTP] GET https://restful-booker.herokuapp.com/booking/7613 -> 200 (427 ms)
+HTTP 200 (427 ms)
+Content-Length: 188
+Content-Type: application/json; charset=utf-8
+Date: Tue, 08 Dec 2026 10:57:11 GMT
+Etag: W/"bc-QNR+knMkj+z9BoPZjImTo+7tRoM"
+Nel: {"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}
+Report-To: {"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=7TK%2BNvUqqX5cDlMUtCowiz5nDTNCPdVIFzgVxEe%2BawM%3D\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\u0026ts=1796727431"}],"max_age":3600}
+Reporting-Endpoints: heroku-nel="https://nel.heroku.com/reports?s=7TK%2BNvUqqX5cDlMUtCowiz5nDTNCPdVIFzgVxEe%2BawM%3D&sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&ts=1796727431"
+Server: Heroku
+Via: 1.1 heroku-router
+X-Powered-By: Express
+
+{"firstname":"Patchijlqb","lastname":"Test17967274322292","totalprice":387,"depositpaid":true,"bookingdates":{"checkin":"2026-12-09","checkout":"2026-12-11"},"additionalneeds":"Breakfast"}
+[HTTP] POST https://restful-booker.herokuapp.com/auth -> 200 (434 ms)
+HTTP 200 (434 ms)
+Content-Length: 27
+Content-Type: application/json; charset=utf-8
+Date: Tue, 08 Dec 2026 10:57:12 GMT
+Etag: W/"1b-5UK1LekbkykTcMD3WowLxAVhDeY"
+Nel: {"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}
+Report-To: {"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=0XQ%2BmRZiYeA7gGRPZuUdChC1rt1z5IEme6qaZ2ha7zQ%3D\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\u0026ts=1796727432"}],"max_age":3600}
+Reporting-Endpoints: heroku-nel="https://nel.heroku.com/reports?s=0XQ%2BmRZiYeA7gGRPZuUdChC1rt1z5IEme6qaZ2ha7zQ%3D&sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&ts=1796727432"
+Server: Heroku
+Via: 1.1 heroku-router
+X-Powered-By: Express
+
+{"token":"****"}
+[HTTP] DELETE https://restful-booker.herokuapp.com/booking/7613 -> 201 (427 ms)
+HTTP 201 (427 ms)
+Content-Length: 7
+Content-Type: text/plain; charset=utf-8
+Date: Tue, 08 Dec 2026 10:57:12 GMT
+Etag: W/"7-rM9AyJuqT6iOan/xHh+AW+7K/T8"
+Nel: {"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}
+Report-To: {"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=0XQ%2BmRZiYeA7gGRPZuUdChC1rt1z5IEme6qaZ2ha7zQ%3D\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\u0026ts=1796727432"}],"max_age":3600}
+Reporting-Endpoints: heroku-nel="https://nel.heroku.com/reports?s=0XQ%2BmRZiYeA7gGRPZuUdChC1rt1z5IEme6qaZ2ha7zQ%3D&sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&ts=1796727432"
+Server: Heroku
+Via: 1.1 heroku-router
+X-Powered-By: Express
+
+Created
+[HTTP] GET https://restful-booker.herokuapp.com/booking/7613 -> 404 (408 ms)
+HTTP 404 (408 ms)
+Content-Length: 9
+Content-Type: text/plain; charset=utf-8
+Date: Tue, 08 Dec 2026 10:57:13 GMT
+Etag: W/"9-0gXL1ngzMqISxa6S1zx3F4wtLyg"
+Nel: {"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}
+Report-To: {"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=OBtfa4D216IKmPDeVC0yOwl8jgZchNUWdEUELNNVLUQ%3D\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\u0026ts=1796727433"}],"max_age":3600}
+Reporting-Endpoints: heroku-nel="https://nel.heroku.com/reports?s=OBtfa4D216IKmPDeVC0yOwl8jgZchNUWdEUELNNVLUQ%3D&sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&ts=1796727433"
+Server: Heroku
+Via: 1.1 heroku-router
+X-Powered-By: Express
+
+Not Found
+[TEMIZLIK] Tamam: RB rezervasyonunu sil: 7613
+[HTTP] POST https://restful-booker.herokuapp.com/booking -> 200 (423 ms)
+HTTP 200 (423 ms)
+Content-Length: 217
+Content-Type: application/json; charset=utf-8
+Date: Tue, 08 Dec 2026 10:57:13 GMT
+Etag: W/"d9-vhPrbdZN/sdMNghPoabVskOnN4c"
+Nel: {"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}
+Report-To: {"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=OBtfa4D216IKmPDeVC0yOwl8jgZchNUWdEUELNNVLUQ%3D\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\u0026ts=1796727433"}],"max_age":3600}
+Reporting-Endpoints: heroku-nel="https://nel.heroku.com/reports?s=OBtfa4D216IKmPDeVC0yOwl8jgZchNUWdEUELNNVLUQ%3D&sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&ts=1796727433"
+Server: Heroku
+Via: 1.1 heroku-router
+X-Powered-By: Express
+
+{"bookingid":7643,"booking":{"firstname":"Furkandvkm","lastname":"Test17967274351893","totalprice":328,"depositpaid":true,"bookingdates":{"checkin":"2026-12-09","checkout":"2026-12-11"},"additionalneeds":"Breakfast"}}
+[HTTP] PUT https://restful-booker.herokuapp.com/booking/7643 -> 403 (408 ms)
+HTTP 403 (408 ms)
+Content-Length: 9
+Content-Type: text/plain; charset=utf-8
+Date: Tue, 08 Dec 2026 10:57:14 GMT
+Etag: W/"9-PatfYBLj4Um1qTm5zrukoLhNyPU"
+Nel: {"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}
+Report-To: {"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=lKk47T4KR4uC6ql0ftGjco%2B48brkrU0dozNyARdK%2FP0%3D\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\u0026ts=1796727434"}],"max_age":3600}
+Reporting-Endpoints: heroku-nel="https://nel.heroku.com/reports?s=lKk47T4KR4uC6ql0ftGjco%2B48brkrU0dozNyARdK%2FP0%3D&sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&ts=1796727434"
+Server: Heroku
+Via: 1.1 heroku-router
+X-Powered-By: Express
+
+Forbidden
+[HTTP] GET https://restful-booker.herokuapp.com/booking/7643 -> 200 (419 ms)
+HTTP 200 (419 ms)
+Content-Length: 188
+Content-Type: application/json; charset=utf-8
+Date: Tue, 08 Dec 2026 10:57:14 GMT
+Etag: W/"bc-nzkrOtSSiFtcmegFSB9q5Nyp9j0"
+Nel: {"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}
+Report-To: {"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=lKk47T4KR4uC6ql0ftGjco%2B48brkrU0dozNyARdK%2FP0%3D\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\u0026ts=1796727434"}],"max_age":3600}
+Reporting-Endpoints: heroku-nel="https://nel.heroku.com/reports?s=lKk47T4KR4uC6ql0ftGjco%2B48brkrU0dozNyARdK%2FP0%3D&sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&ts=1796727434"
+Server: Heroku
+Via: 1.1 heroku-router
+X-Powered-By: Express
+
+{"firstname":"Furkandvkm","lastname":"Test17967274351893","totalprice":328,"depositpaid":true,"bookingdates":{"checkin":"2026-12-09","checkout":"2026-12-11"},"additionalneeds":"Breakfast"}
+[HTTP] DELETE https://restful-booker.herokuapp.com/booking/7643 -> 201 (428 ms)
+HTTP 201 (428 ms)
+Content-Length: 7
+Content-Type: text/plain; charset=utf-8
+Date: Tue, 08 Dec 2026 10:57:14 GMT
+Etag: W/"7-rM9AyJuqT6iOan/xHh+AW+7K/T8"
+Nel: {"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}
+Report-To: {"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=lKk47T4KR4uC6ql0ftGjco%2B48brkrU0dozNyARdK%2FP0%3D\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\u0026ts=1796727434"}],"max_age":3600}
+Reporting-Endpoints: heroku-nel="https://nel.heroku.com/reports?s=lKk47T4KR4uC6ql0ftGjco%2B48brkrU0dozNyARdK%2FP0%3D&sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&ts=1796727434"
+Server: Heroku
+Via: 1.1 heroku-router
+X-Powered-By: Express
+
+Created
+[TEMIZLIK] Tamam: RB rezervasyonunu sil: 7643
+[HTTP] POST https://restful-booker.herokuapp.com/booking -> 200 (427 ms)
+HTTP 200 (427 ms)
+Content-Length: 217
+Content-Type: application/json; charset=utf-8
+Date: Tue, 08 Dec 2026 10:57:15 GMT
+Etag: W/"d9-/15ZWLw2HWEu4LAz0QFFsenbD8E"
+Nel: {"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}
+Report-To: {"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=uTpJRiZ9rHr6C9Mz%2BptrXQpm0%2FWEQH5Y57l3jW6BWNc%3D\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\u0026ts=1796727435"}],"max_age":3600}
+Reporting-Endpoints: heroku-nel="https://nel.heroku.com/reports?s=uTpJRiZ9rHr6C9Mz%2BptrXQpm0%2FWEQH5Y57l3jW6BWNc%3D&sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&ts=1796727435"
+Server: Heroku
+Via: 1.1 heroku-router
+X-Powered-By: Express
+
+{"bookingid":7663,"booking":{"firstname":"Furkanusdn","lastname":"Test17967274369485","totalprice":524,"depositpaid":true,"bookingdates":{"checkin":"2026-12-09","checkout":"2026-12-11"},"additionalneeds":"Breakfast"}}
+[HTTP] PUT https://restful-booker.herokuapp.com/booking/7663 -> 403 (415 ms)
+HTTP 403 (415 ms)
+Content-Length: 9
+Content-Type: text/plain; charset=utf-8
+Date: Tue, 08 Dec 2026 10:57:15 GMT
+Etag: W/"9-PatfYBLj4Um1qTm5zrukoLhNyPU"
+Nel: {"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}
+Report-To: {"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=uTpJRiZ9rHr6C9Mz%2BptrXQpm0%2FWEQH5Y57l3jW6BWNc%3D\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\u0026ts=1796727435"}],"max_age":3600}
+Reporting-Endpoints: heroku-nel="https://nel.heroku.com/reports?s=uTpJRiZ9rHr6C9Mz%2BptrXQpm0%2FWEQH5Y57l3jW6BWNc%3D&sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&ts=1796727435"
+Server: Heroku
+Via: 1.1 heroku-router
+X-Powered-By: Express
+
+Forbidden
+[HTTP] GET https://restful-booker.herokuapp.com/booking/7663 -> 200 (431 ms)
+HTTP 200 (431 ms)
+Content-Length: 188
+Content-Type: application/json; charset=utf-8
+Date: Tue, 08 Dec 2026 10:57:16 GMT
+Etag: W/"bc-Fy7jn6V6LZ0bIUrOOp8iG1y0u/Y"
+Nel: {"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}
+Report-To: {"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=GQVP5nGDicXqnTW1tBlu4B%2FBDnSD01%2F82kdY02WAx5o%3D\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\u0026ts=1796727436"}],"max_age":3600}
+Reporting-Endpoints: heroku-nel="https://nel.heroku.com/reports?s=GQVP5nGDicXqnTW1tBlu4B%2FBDnSD01%2F82kdY02WAx5o%3D&sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&ts=1796727436"
+Server: Heroku
+Via: 1.1 heroku-router
+X-Powered-By: Express
+
+{"firstname":"Furkanusdn","lastname":"Test17967274369485","totalprice":524,"depositpaid":true,"bookingdates":{"checkin":"2026-12-09","checkout":"2026-12-11"},"additionalneeds":"Breakfast"}
+[HTTP] DELETE https://restful-booker.herokuapp.com/booking/7663 -> 201 (416 ms)
+HTTP 201 (416 ms)
+Content-Length: 7
+Content-Type: text/plain; charset=utf-8
+Date: Tue, 08 Dec 2026 10:57:16 GMT
+Etag: W/"7-rM9AyJuqT6iOan/xHh+AW+7K/T8"
+Nel: {"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}
+Report-To: {"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=GQVP5nGDicXqnTW1tBlu4B%2FBDnSD01%2F82kdY02WAx5o%3D\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\u0026ts=1796727436"}],"max_age":3600}
+Reporting-Endpoints: heroku-nel="https://nel.heroku.com/reports?s=GQVP5nGDicXqnTW1tBlu4B%2FBDnSD01%2F82kdY02WAx5o%3D&sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&ts=1796727436"
+Server: Heroku
+Via: 1.1 heroku-router
+X-Powered-By: Express
+
+Created
+[TEMIZLIK] Tamam: RB rezervasyonunu sil: 7663
+[HTTP] POST https://restful-booker.herokuapp.com/booking -> 200 (424 ms)
+HTTP 200 (424 ms)
+Content-Length: 217
+Content-Type: application/json; charset=utf-8
+Date: Tue, 08 Dec 2026 10:57:17 GMT
+Etag: W/"d9-tSBMfHpW4SjGw9AXED9yUtAVyjc"
+Nel: {"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}
+Report-To: {"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=QuJ48oyHMgHOiK7aOFdMfCg0Asxpvmn3Kh5YEELFE0E%3D\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\u0026ts=1796727437"}],"max_age":3600}
+Reporting-Endpoints: heroku-nel="https://nel.heroku.com/reports?s=QuJ48oyHMgHOiK7aOFdMfCg0Asxpvmn3Kh5YEELFE0E%3D&sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&ts=1796727437"
+Server: Heroku
+Via: 1.1 heroku-router
+X-Powered-By: Express
+
+{"bookingid":7678,"booking":{"firstname":"Furkantbqj","lastname":"Test17967274387487","totalprice":715,"depositpaid":true,"bookingdates":{"checkin":"2026-12-09","checkout":"2026-12-11"},"additionalneeds":"Breakfast"}}
+[HTTP] DELETE https://restful-booker.herokuapp.com/booking/7678 -> 201 (427 ms)
+HTTP 201 (427 ms)
+Content-Length: 7
+Content-Type: text/plain; charset=utf-8
+Date: Tue, 08 Dec 2026 10:57:17 GMT
+Etag: W/"7-rM9AyJuqT6iOan/xHh+AW+7K/T8"
+Nel: {"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}
+Report-To: {"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=QuJ48oyHMgHOiK7aOFdMfCg0Asxpvmn3Kh5YEELFE0E%3D\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\u0026ts=1796727437"}],"max_age":3600}
+Reporting-Endpoints: heroku-nel="https://nel.heroku.com/reports?s=QuJ48oyHMgHOiK7aOFdMfCg0Asxpvmn3Kh5YEELFE0E%3D&sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&ts=1796727437"
+Server: Heroku
+Via: 1.1 heroku-router
+X-Powered-By: Express
+
+Created
+[HTTP] GET https://restful-booker.herokuapp.com/booking/7678 -> 404 (422 ms)
+HTTP 404 (422 ms)
+Content-Length: 9
+Content-Type: text/plain; charset=utf-8
+Date: Tue, 08 Dec 2026 10:57:18 GMT
+Etag: W/"9-0gXL1ngzMqISxa6S1zx3F4wtLyg"
+Nel: {"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}
+Report-To: {"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=Qoo6KTz%2BbwuiHxu4V%2BYwib1mjgR3cYc6OBrkPrzlSqU%3D\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\u0026ts=1796727438"}],"max_age":3600}
+Reporting-Endpoints: heroku-nel="https://nel.heroku.com/reports?s=Qoo6KTz%2BbwuiHxu4V%2BYwib1mjgR3cYc6OBrkPrzlSqU%3D&sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&ts=1796727438"
+Server: Heroku
+Via: 1.1 heroku-router
+X-Powered-By: Express
+
+Not Found
+[TEMIZLIK] Tamam: RB rezervasyonunu sil: 7678
+[HTTP] GET https://restful-booker.herokuapp.com/booking/abc -> 404 (413 ms)
+HTTP 404 (413 ms)
+Content-Length: 9
+Content-Type: text/plain; charset=utf-8
+Date: Tue, 08 Dec 2026 10:57:18 GMT
+Etag: W/"9-0gXL1ngzMqISxa6S1zx3F4wtLyg"
+Nel: {"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}
+Report-To: {"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=Qoo6KTz%2BbwuiHxu4V%2BYwib1mjgR3cYc6OBrkPrzlSqU%3D\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\u0026ts=1796727438"}],"max_age":3600}
+Reporting-Endpoints: heroku-nel="https://nel.heroku.com/reports?s=Qoo6KTz%2BbwuiHxu4V%2BYwib1mjgR3cYc6OBrkPrzlSqU%3D&sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&ts=1796727438"
+Server: Heroku
+Via: 1.1 heroku-router
+X-Powered-By: Express
+
+Not Found
+[HTTP] POST https://restful-booker.herokuapp.com/booking -> 500 (412 ms)
+HTTP 500 (412 ms)
+Content-Length: 21
+Content-Type: text/plain; charset=utf-8
+Date: Tue, 08 Dec 2026 10:57:18 GMT
+Etag: W/"15-/6VXivhc2MKdLfIkLcUE47K6aH0"
+Nel: {"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}
+Report-To: {"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=Qoo6KTz%2BbwuiHxu4V%2BYwib1mjgR3cYc6OBrkPrzlSqU%3D\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\u0026ts=1796727438"}],"max_age":3600}
+Reporting-Endpoints: heroku-nel="https://nel.heroku.com/reports?s=Qoo6KTz%2BbwuiHxu4V%2BYwib1mjgR3cYc6OBrkPrzlSqU%3D&sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&ts=1796727438"
+Server: Heroku
+Via: 1.1 heroku-router
+X-Powered-By: Express
+
+Internal Server Error
+[HTTP] POST https://restful-booker.herokuapp.com/booking -> 200 (421 ms)
+HTTP 200 (421 ms)
+Content-Length: 218
+Content-Type: application/json; charset=utf-8
+Date: Tue, 08 Dec 2026 10:57:19 GMT
+Etag: W/"da-Ezef6doWayLfN5ie3TfThol5pv8"
+Nel: {"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}
+Report-To: {"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=YFXGj01kCVZSIDj0Lsw0%2FAOIGDFcA41AV6RWIUlPB6o%3D\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\u0026ts=1796727439"}],"max_age":3600}
+Reporting-Endpoints: heroku-nel="https://nel.heroku.com/reports?s=YFXGj01kCVZSIDj0Lsw0%2FAOIGDFcA41AV6RWIUlPB6o%3D&sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&ts=1796727439"
+Server: Heroku
+Via: 1.1 heroku-router
+X-Powered-By: Express
+
+{"bookingid":7704,"booking":{"firstname":"Furkanpffv","lastname":"Test17967274409669","totalprice":null,"depositpaid":true,"bookingdates":{"checkin":"2026-12-09","checkout":"2026-12-11"},"additionalneeds":"Breakfast"}}
+[HTTP] GET https://restful-booker.herokuapp.com/booking/7704 -> 200 (411 ms)
+HTTP 200 (411 ms)
+Content-Length: 189
+Content-Type: application/json; charset=utf-8
+Date: Tue, 08 Dec 2026 10:57:19 GMT
+Etag: W/"bd-eToPP1zNERVngxuky5e3zgJDfBM"
+Nel: {"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}
+Report-To: {"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=YFXGj01kCVZSIDj0Lsw0%2FAOIGDFcA41AV6RWIUlPB6o%3D\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\u0026ts=1796727439"}],"max_age":3600}
+Reporting-Endpoints: heroku-nel="https://nel.heroku.com/reports?s=YFXGj01kCVZSIDj0Lsw0%2FAOIGDFcA41AV6RWIUlPB6o%3D&sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&ts=1796727439"
+Server: Heroku
+Via: 1.1 heroku-router
+X-Powered-By: Express
+
+{"firstname":"Furkanpffv","lastname":"Test17967274409669","totalprice":null,"depositpaid":true,"bookingdates":{"checkin":"2026-12-09","checkout":"2026-12-11"},"additionalneeds":"Breakfast"}
+[HTTP] DELETE https://restful-booker.herokuapp.com/booking/7704 -> 201 (427 ms)
+HTTP 201 (427 ms)
+Content-Length: 7
+Content-Type: text/plain; charset=utf-8
+Date: Tue, 08 Dec 2026 10:57:20 GMT
+Etag: W/"7-rM9AyJuqT6iOan/xHh+AW+7K/T8"
+Nel: {"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}
+Report-To: {"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=CIukEX6odXbPwjL240V5BSr2yxKQAbIC%2BXOagGli%2F48%3D\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\u0026ts=1796727440"}],"max_age":3600}
+Reporting-Endpoints: heroku-nel="https://nel.heroku.com/reports?s=CIukEX6odXbPwjL240V5BSr2yxKQAbIC%2BXOagGli%2F48%3D&sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&ts=1796727440"
+Server: Heroku
+Via: 1.1 heroku-router
+X-Powered-By: Express
+
+Created
+[TEMIZLIK] Tamam: RB rezervasyonunu sil: 7704
+[HTTP] GET https://restful-booker.herokuapp.com/booking -> 200 (412 ms)
+HTTP 200 (412 ms)
+Content-Length: 125549
+Content-Type: application/json; charset=utf-8
+Date: Tue, 08 Dec 2026 10:57:20 GMT
+Etag: W/"1ea6d-MerzNBbagwh4tnhF65MYnD5m734"
+Nel: {"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}
+Report-To: {"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=CIukEX6odXbPwjL240V5BSr2yxKQAbIC%2BXOagGli%2F48%3D\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\u0026ts=1796727440"}],"max_age":3600}
+Reporting-Endpoints: heroku-nel="https://nel.heroku.com/reports?s=CIukEX6odXbPwjL240V5BSr2yxKQAbIC%2BXOagGli%2F48%3D&sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&ts=1796727440"
+Server: Heroku
+Via: 1.1 heroku-router
+X-Powered-By: Express
+
+[{"bookingid":1},{"bookingid":2},{"bookingid":3},{"bookingid":4},{"bookingid":5},{"bookingid":6},{"bookingid":7},{"bookingid":8},{"bookingid":9},{"bookingid":10},{"bookingid":11},{"bookingid":12},{"bookingid":13},{"bookingid":14},{"bookingid":16},{"bookingid":17},{"bookingid":18},{"bookingid":19},{"bookingid":20},{"bookingid":21},{"bookingid":22},{"bookingid":23},{"bookingid":24},{"bookingid":25},{"bookingid":27},{"bookingid":28},{"bookingid":29},{"bookingid":31},{"bookingid":32},{"bookingid":33},{"bookingid":34},{"bookingid":35},{"bookingid":36},{"bookingid":37},{"bookingid":38},{"bookingid":39},{"bookingid":40},{"bookingid":42},{"bookingid":43},{"bookingid":44},{"bookingid":45},{"bookingid":46},{"bookingid":47},{"bookingid":48},{"bookingid":49}
+... (124793 karakter kisaltildi)
+[HTTP] POST https://restful-booker.herokuapp.com/booking -> 200 (422 ms)
+HTTP 200 (422 ms)
+Content-Length: 218
+Content-Type: application/json; charset=utf-8
+Date: Tue, 08 Dec 2026 10:57:22 GMT
+Etag: W/"da-wvooshYntMo8TuFCRIlU1MB4EtM"
+Nel: {"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}
+Report-To: {"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=M1rA4pvDZ%2Fm0yaydjqo3rCRTfrYUWPnNWlFQmETLpCA%3D\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\u0026ts=1796727442"}],"max_age":3600}
+Reporting-Endpoints: heroku-nel="https://nel.heroku.com/reports?s=M1rA4pvDZ%2Fm0yaydjqo3rCRTfrYUWPnNWlFQmETLpCA%3D&sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&ts=1796727442"
+Server: Heroku
+Via: 1.1 heroku-router
+X-Powered-By: Express
+
+{"bookingid":7729,"booking":{"firstname":"Furkanfzgx","lastname":"Test179672744412610","totalprice":436,"depositpaid":true,"bookingdates":{"checkin":"2026-12-09","checkout":"2026-12-11"},"additionalneeds":"Breakfast"}}
+[HTTP] DELETE https://restful-booker.herokuapp.com/booking/7729 -> 201 (421 ms)
+HTTP 201 (421 ms)
+Content-Length: 7
+Content-Type: text/plain; charset=utf-8
+Date: Tue, 08 Dec 2026 10:57:23 GMT
+Etag: W/"7-rM9AyJuqT6iOan/xHh+AW+7K/T8"
+Nel: {"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}
+Report-To: {"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=HzKBGNQKOIPCDoNjobMf8%2B0bi17GH9qYYe7J9eUPmm8%3D\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\u0026ts=1796727443"}],"max_age":3600}
+Reporting-Endpoints: heroku-nel="https://nel.heroku.com/reports?s=HzKBGNQKOIPCDoNjobMf8%2B0bi17GH9qYYe7J9eUPmm8%3D&sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&ts=1796727443"
+Server: Heroku
+Via: 1.1 heroku-router
+X-Powered-By: Express
+
+Created
+[TEMIZLIK] Tamam: RB rezervasyonunu sil: 7729
+[HTTP] POST https://restful-booker.herokuapp.com/booking -> 200 (401 ms)
+HTTP 200 (401 ms)
+Content-Length: 218
+Content-Type: application/json; charset=utf-8
+Date: Tue, 08 Dec 2026 10:57:23 GMT
+Etag: W/"da-YQ24Wju6gUHJhQcT3VTT1D825mY"
+Nel: {"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}
+Report-To: {"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=HzKBGNQKOIPCDoNjobMf8%2B0bi17GH9qYYe7J9eUPmm8%3D\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\u0026ts=1796727443"}],"max_age":3600}
+Reporting-Endpoints: heroku-nel="https://nel.heroku.com/reports?s=HzKBGNQKOIPCDoNjobMf8%2B0bi17GH9qYYe7J9eUPmm8%3D&sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&ts=1796727443"
+Server: Heroku
+Via: 1.1 heroku-router
+X-Powered-By: Express
+
+{"bookingid":7733,"booking":{"firstname":"Furkankyes","lastname":"Test179672744502411","totalprice":270,"depositpaid":true,"bookingdates":{"checkin":"2026-12-09","checkout":"2026-12-11"},"additionalneeds":"Breakfast"}}
+[HTTP] GET https://restful-booker.herokuapp.com/booking/7733 -> 200 (417 ms)
+HTTP 200 (417 ms)
+Content-Length: 189
+Content-Type: application/json; charset=utf-8
+Date: Tue, 08 Dec 2026 10:57:23 GMT
+Etag: W/"bd-YcDpSI5d57I9I279t3kgi5XCMpo"
+Nel: {"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}
+Report-To: {"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=HzKBGNQKOIPCDoNjobMf8%2B0bi17GH9qYYe7J9eUPmm8%3D\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\u0026ts=1796727443"}],"max_age":3600}
+Reporting-Endpoints: heroku-nel="https://nel.heroku.com/reports?s=HzKBGNQKOIPCDoNjobMf8%2B0bi17GH9qYYe7J9eUPmm8%3D&sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&ts=1796727443"
+Server: Heroku
+Via: 1.1 heroku-router
+X-Powered-By: Express
+
+{"firstname":"Furkankyes","lastname":"Test179672744502411","totalprice":270,"depositpaid":true,"bookingdates":{"checkin":"2026-12-09","checkout":"2026-12-11"},"additionalneeds":"Breakfast"}
+[HTTP] DELETE https://restful-booker.herokuapp.com/booking/7733 -> 201 (433 ms)
+HTTP 201 (433 ms)
+Content-Length: 7
+Content-Type: text/plain; charset=utf-8
+Date: Tue, 08 Dec 2026 10:57:24 GMT
+Etag: W/"7-rM9AyJuqT6iOan/xHh+AW+7K/T8"
+Nel: {"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}
+Report-To: {"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=qArEMFzGqqo0iedoplHyaDa559S9WMQmNKw7HUNg6YY%3D\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\u0026ts=1796727444"}],"max_age":3600}
+Reporting-Endpoints: heroku-nel="https://nel.heroku.com/reports?s=qArEMFzGqqo0iedoplHyaDa559S9WMQmNKw7HUNg6YY%3D&sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&ts=1796727444"
+Server: Heroku
+Via: 1.1 heroku-router
+X-Powered-By: Express
+
+Created
+[TEMIZLIK] Tamam: RB rezervasyonunu sil: 7733
+[HTTP] POST https://restful-booker.herokuapp.com/booking -> 200 (431 ms)
+HTTP 200 (431 ms)
+Content-Length: 218
+Content-Type: application/json; charset=utf-8
+Date: Tue, 08 Dec 2026 10:57:24 GMT
+Etag: W/"da-qIkNtv01Cu+mSW1hGOMM0w4ot0o"
+Nel: {"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}
+Report-To: {"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=qArEMFzGqqo0iedoplHyaDa559S9WMQmNKw7HUNg6YY%3D\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\u0026ts=1796727444"}],"max_age":3600}
+Reporting-Endpoints: heroku-nel="https://nel.heroku.com/reports?s=qArEMFzGqqo0iedoplHyaDa559S9WMQmNKw7HUNg6YY%3D&sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&ts=1796727444"
+Server: Heroku
+Via: 1.1 heroku-router
+X-Powered-By: Express
+
+{"bookingid":7747,"booking":{"firstname":"Furkanjwsh","lastname":"Test179672744637912","totalprice":448,"depositpaid":true,"bookingdates":{"checkin":"2026-12-09","checkout":"2026-12-11"},"additionalneeds":"Breakfast"}}
+[HTTP] PUT https://restful-booker.herokuapp.com/booking/7747 -> 200 (433 ms)
+HTTP 200 (433 ms)
+Content-Length: 189
+Content-Type: application/json; charset=utf-8
+Date: Tue, 08 Dec 2026 10:57:25 GMT
+Etag: W/"bd-kmpTpz055Ob1IeztMQowZU5DSj4"
+Nel: {"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}
+Report-To: {"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=EQ05TR9%2FlkgIlQgb1gS9Orb%2FpLma0sZuaRB12n2FhyM%3D\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\u0026ts=1796727445"}],"max_age":3600}
+Reporting-Endpoints: heroku-nel="https://nel.heroku.com/reports?s=EQ05TR9%2FlkgIlQgb1gS9Orb%2FpLma0sZuaRB12n2FhyM%3D&sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&ts=1796727445"
+Server: Heroku
+Via: 1.1 heroku-router
+X-Powered-By: Express
+
+{"firstname":"Furkanfyhs","lastname":"Test179672744685013","totalprice":967,"depositpaid":true,"bookingdates":{"checkin":"2026-12-09","checkout":"2026-12-11"},"additionalneeds":"Breakfast"}
+[HTTP] DELETE https://restful-booker.herokuapp.com/booking/7747 -> 201 (416 ms)
+HTTP 201 (416 ms)
+Content-Length: 7
+Content-Type: text/plain; charset=utf-8
+Date: Tue, 08 Dec 2026 10:57:25 GMT
+Etag: W/"7-rM9AyJuqT6iOan/xHh+AW+7K/T8"
+Nel: {"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}
+Report-To: {"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=EQ05TR9%2FlkgIlQgb1gS9Orb%2FpLma0sZuaRB12n2FhyM%3D\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\u0026ts=1796727445"}],"max_age":3600}
+Reporting-Endpoints: heroku-nel="https://nel.heroku.com/reports?s=EQ05TR9%2FlkgIlQgb1gS9Orb%2FpLma0sZuaRB12n2FhyM%3D&sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&ts=1796727445"
+Server: Heroku
+Via: 1.1 heroku-router
+X-Powered-By: Express
+
+Created
+[TEMIZLIK] Tamam: RB rezervasyonunu sil: 7747
+[HTTP] POST https://restful-booker.herokuapp.com/auth -> 200 (421 ms)
+HTTP 200 (421 ms)
+Content-Length: 28
+Content-Type: application/json; charset=utf-8
+Date: Tue, 08 Dec 2026 10:57:26 GMT
+Etag: W/"1c-J3EiwfZwVQjKTKvpvazUfTni8fI"
+Nel: {"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}
+Report-To: {"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=lonXLA5QbXysXoPOA2rx2CtCsO0F2NTRMFLAj5bahkk%3D\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\u0026ts=1796727446"}],"max_age":3600}
+Reporting-Endpoints: heroku-nel="https://nel.heroku.com/reports?s=lonXLA5QbXysXoPOA2rx2CtCsO0F2NTRMFLAj5bahkk%3D&sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&ts=1796727446"
+Server: Heroku
+Via: 1.1 heroku-router
+X-Powered-By: Express
+
+{"reason":"Bad credentials"}
+[HTTP] GET https://restful-booker.herokuapp.com/ping -> 201 (412 ms)
+HTTP 201 (412 ms)
+Content-Length: 7
+Content-Type: text/plain; charset=utf-8
+Date: Tue, 08 Dec 2026 10:57:26 GMT
+Etag: W/"7-rM9AyJuqT6iOan/xHh+AW+7K/T8"
+Nel: {"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}
+Report-To: {"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=lonXLA5QbXysXoPOA2rx2CtCsO0F2NTRMFLAj5bahkk%3D\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\u0026ts=1796727446"}],"max_age":3600}
+Reporting-Endpoints: heroku-nel="https://nel.heroku.com/reports?s=lonXLA5QbXysXoPOA2rx2CtCsO0F2NTRMFLAj5bahkk%3D&sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&ts=1796727446"
+Server: Heroku
+Via: 1.1 heroku-router
+X-Powered-By: Express
+
+Created
+[HTTP] POST https://restful-booker.herokuapp.com/auth -> 200 (416 ms)
+HTTP 200 (416 ms)
+Content-Length: 27
+Content-Type: application/json; charset=utf-8
+Date: Tue, 08 Dec 2026 10:57:27 GMT
+Etag: W/"1b-djgIhMu9s395AVyW7/3kCN24464"
+Nel: {"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}
+Report-To: {"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=%2Fg6Nha0%2Bwt1NCGz7X2FRYa%2FYIGbPJSCxIGZg6m3yk9g%3D\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\u0026ts=1796727447"}],"max_age":3600}
+Reporting-Endpoints: heroku-nel="https://nel.heroku.com/reports?s=%2Fg6Nha0%2Bwt1NCGz7X2FRYa%2FYIGbPJSCxIGZg6m3yk9g%3D&sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&ts=1796727447"
+Server: Heroku
+Via: 1.1 heroku-router
+X-Powered-By: Express
+
+{"token":"****"}
+[ERROR] Tests run: 14, Failures: 2, Errors: 0, Skipped: 0, Time elapsed: 26.34 s <<< FAILURE! -- in TestSuite
+[ERROR] com.furkantopal.api.tests.rb.RbRezervasyonTestleri.rbN09_firstnameEksikReddedilir -- Time elapsed: 0.452 s <<< FAILURE!
+java.lang.AssertionError: 
+The following asserts failed:
+	Eksik zorunlu alan istemci hatasi (400) olmali; bkz. BUG-002. HTTP kodu expected [400] but found [500]
+	at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:46)
+	at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:30)
+	at com.furkantopal.api.tests.rb.RbRezervasyonTestleri.rbN09_firstnameEksikReddedilir(RbRezervasyonTestleri.java:140)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:739)
+	at org.testng.TestRunner.run(TestRunner.java:614)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+
+[ERROR] com.furkantopal.api.tests.rb.RbRezervasyonTestleri.rbN10_gecersizTotalpriceReddedilir -- Time elapsed: 0.923 s <<< FAILURE!
+java.lang.AssertionError: 
+The following asserts failed:
+	Tipe uymayan totalprice istemci hatasi (400) olmali; bkz. BUG-001. HTTP kodu expected [400] but found [200],
+	Rezervasyon olusturulmamali (bookingid olmamali) expected [null] but found [7704],
+	Kayit olustuysa kalici totalprice Number olmali; GET ile gelen: null expected [true] but found [false]
+	at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:46)
+	at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:30)
+	at com.furkantopal.api.tests.rb.RbRezervasyonTestleri.rbN10_gecersizTotalpriceReddedilir(RbRezervasyonTestleri.java:169)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:739)
+	at org.testng.TestRunner.run(TestRunner.java:614)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+
+[INFO] 
+[INFO] Results:
+[INFO] 
+[ERROR] Failures: 
+[ERROR]   RbRezervasyonTestleri.rbN09_firstnameEksikReddedilir:140 The following asserts failed:
+	Eksik zorunlu alan istemci hatasi (400) olmali; bkz. BUG-002. HTTP kodu expected [400] but found [500]
+[ERROR]   RbRezervasyonTestleri.rbN10_gecersizTotalpriceReddedilir:169 The following asserts failed:
+	Tipe uymayan totalprice istemci hatasi (400) olmali; bkz. BUG-001. HTTP kodu expected [400] but found [200],
+	Rezervasyon olusturulmamali (bookingid olmamali) expected [null] but found [7704],
+	Kayit olustuysa kalici totalprice Number olmali; GET ile gelen: null expected [true] but found [false]
+[INFO] 
+[ERROR] Tests run: 14, Failures: 2, Errors: 0, Skipped: 0
+[INFO] 
+[ERROR] There are test failures.
+
+Please refer to C:\Users\furkan.topal\Desktop\ButunProjeler\6_Hafta_API_Otomasyon\target\surefire-reports for the individual test results.
+Please refer to dump files (if any exist) [date].dump, [date]-jvmRun[N].dump and [date].dumpstream.
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  32.252 s
+[INFO] Finished at: 2026-12-08T13:57:29+03:00
+[INFO] ------------------------------------------------------------------------

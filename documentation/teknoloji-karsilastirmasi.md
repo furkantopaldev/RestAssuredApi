@@ -23,7 +23,7 @@ Bu belgede 4. haftada Postman ile hazirladigim API testlerini kod tabanli bir ot
 | Parametrik test | TestNG `@DataProvider`; her kombinasyon raporda ayri satir olarak gorunur. | `for` dongusuyle test uretme veya parametrize kaliplari. | `@pytest.mark.parametrize`; cok guclu ve kisa. |
 | Gruplama / tag | TestNG `groups` (positive, negative, e2e) ve `testng.xml`; Maven'dan `-Dgroups=` ile secilebilir. | `@tag` ve `--grep`. | `@pytest.mark` ve `-m`. |
 | Kurulum / teardown | `@BeforeMethod`, `@AfterMethod(alwaysRun = true)`, `try/finally`; test fail olsa da temizlik calisir. | `beforeEach/afterEach`, fixture'lar. | Fixture'lar (`yield` sonrasi temizlik); cok guclu. |
-| Raporlama | Allure (allure-testng + allure-rest-assured): request/response detaylari, adimlar, gruplar. | Yerlesik HTML raporu; Allure eklentisi de var. | pytest-html veya Allure eklentisi. |
+| Raporlama | Allure (allure-testng): request/response detaylari (kendi maskeli log filtremizle), adimlar, gruplar. | Yerlesik HTML raporu; Allure eklentisi de var. | pytest-html veya Allure eklentisi. |
 | CI | Maven komutu GitHub Actions'ta dogrudan calisir; Java kurulumu tek adim. | Node kurulumu tek adim. | Python kurulumu tek adim. |
 | Bakim kolayligi | Katmanli yapi (client, endpoint, test) Java'nin sinif yapisina dogal oturur; IDE destegi guclu. | Iyi; kucuk ve orta projelerde hizli. | Iyi; buyuk projelerde tip eksikligi bakimi zorlastirabilir. |
 | Benim deneyimim | 3. haftada Java 17, Maven, TestNG ve Allure kullandim. | Yok. | Sinirli. |
@@ -52,9 +52,17 @@ Bilerek kabul ettigim dezavantajlar:
 | RestAssured json-schema-validator | JSON Schema dogrulamasi |
 | TestNG | Test yasam dongusu, gruplar, DataProvider |
 | Jackson | JSON nesne donusumleri |
-| Allure (allure-testng, allure-rest-assured) | HTML raporu; request/response detaylari |
+| Allure (allure-testng + allure-maven eklentisi) | HTML raporu; request/response ekleri `MaskeliLogFilter` ile eklenir |
 | GitHub Actions | CI |
 
-## 5. Sonra degisebilecekler
+## 5. Sonra degisenler
 
-Kutuphane surumleri proje kurulurken `pom.xml`'de sabitlenecek. Kurulum sirasinda bir uyumsuzluk cikarsa surumler guncellenip bu belgeye not edilecek.
+Gun 1'de planladigim yigindan uygulama sirasinda su noktalarda ayrildim:
+
+| Ne zaman | Degisiklik | Neden |
+|---|---|---|
+| Gun 2 | `allure-rest-assured` cikarildi; istek/yanit ekleri kendi `MaskeliLogFilter` sinifimla ekleniyor | Hazir filtre kendi formatinda logluyor; token ve sifre maskelemesini kontrol edemiyordum. Kendi filtremle konsol ve rapor ayni maskeli metni gosteriyor. |
+| Gun 3 | Testler Ingilizce yerel ayarla calisiyor (`pom.xml`, `-Duser.language=en -Duser.country=US`) | RestAssured 5.5.0, Turkce yerel ayarda POST disindaki isteklerde 400 ve ustu kodlu yanitlari dondurmek yerine hata firlatiyor (RestAssured 6.1.0'da duzeltildi). 6.x'e gecmek yerine ayari sabitledim; 6.x'te uyumsuz degisiklikler var. |
+| Gun 5 | Rapor icin `allure-maven` eklentisi eklendi (`mvn allure:serve`, `mvn allure:report`) | Allure komut satiri aracini ayrica kurmaya gerek kalmasin; CI'da da ayni komut calissin. |
+
+Surumler `pom.xml`'de sabit: RestAssured 5.5.0, TestNG 7.10.2, Allure 2.29.0, Jackson 2.17.2, AspectJ 1.9.22.1.

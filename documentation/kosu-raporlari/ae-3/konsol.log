@@ -1,0 +1,929 @@
+﻿[INFO] Scanning for projects...
+[INFO] 
+[INFO] -------------------< com.furkantopal:api-otomasyon >--------------------
+[INFO] Building api-otomasyon 1.0.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] Loaded 24800 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[INFO] Loaded 64 auto-discovered prefixes for remote repository apache.snapshots (prefixes-apache.snapshots.txt)
+[INFO] 
+[INFO] --- clean:3.5.0:clean (default-clean) @ api-otomasyon ---
+[INFO] Deleting C:\Users\furkan.topal\Desktop\ButunProjeler\6_Hafta_API_Otomasyon\target
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ api-otomasyon ---
+[INFO] skip non existing resourceDirectory C:\Users\furkan.topal\Desktop\ButunProjeler\6_Hafta_API_Otomasyon\src\main\resources
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ api-otomasyon ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] --- resources:3.3.1:copy-resources (allure-kategorileri) @ api-otomasyon ---
+[INFO] Copying 1 resource from src\test\resources\allure to target\allure-results
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ api-otomasyon ---
+[INFO] Copying 9 resources from src\test\resources to target\test-classes
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ api-otomasyon ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 25 source files with javac [debug parameters release 17] to target\test-classes
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ api-otomasyon ---
+[INFO] Using auto detected provider org.apache.maven.surefire.testng.TestNGProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running TestSuite
+SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+[HTTP] POST https://automationexercise.com/api/createAccount -> 200 (2061 ms)
+HTTP 200 (2061 ms)
+Date: Tue, 08 Dec 2026 10:56:00 GMT
+Content-Type: text/html; charset=utf-8
+Content-Length: 49
+Connection: keep-alive
+vary: Accept,Cookie
+referrer-policy: same-origin
+x-frame-options: DENY
+x-content-type-options: nosniff
+allow: OPTIONS, POST
+x-powered-by: Phusion Passenger(R) 6.2.2
+status: 200 OK
+Server: cloudflare
+cf-cache-status: DYNAMIC
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=fNUoQ%2FLnRR9PNGGxPVpDy9wDnht4c1BH802eAHLUpBe7nL8ZUQKIZ%2F1cP8fQ3%2FbOttBwYqKkmuplg7dQrAJszOhFxR2GqZzdkzb7leZZNtYjAprJPgMnPf1mskwc5m29oSNuFIv4YdRK"}]}
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+CF-RAY: a66b3dacec06d2b7-FRA
+alt-svc: h3=":443"; ma=86400
+
+{"responseCode": 201, "message": "User created!"}
+[HTTP] POST https://automationexercise.com/api/verifyLogin -> 200 (982 ms)
+HTTP 200 (982 ms)
+Date: Tue, 08 Dec 2026 10:56:02 GMT
+Content-Type: text/html; charset=utf-8
+Content-Length: 48
+Connection: keep-alive
+vary: Accept,Cookie
+referrer-policy: same-origin
+x-frame-options: DENY
+x-content-type-options: nosniff
+allow: OPTIONS, POST, GET, DELETE, PUT
+x-powered-by: Phusion Passenger(R) 6.2.2
+status: 200 OK
+Server: cloudflare
+cf-cache-status: DYNAMIC
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=Ggb3YHGYd%2BZcVR6j%2BYIwJ0TmKnpfwzhO0VAFeHUhaITMq%2FTf%2FmBfV7nM6OgUQ2cOzH7A9aSkX9kPKarLvamLq1095HMZOAH5fZJ6LBn%2BYsCVno9CKI3EDaxo8TPzUR24owSQBpTdr88B"}]}
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+CF-RAY: a66b3dba8a1c9735-FRA
+alt-svc: h3=":443"; ma=86400
+
+{"responseCode": 200, "message": "User exists!"}
+[HTTP] GET https://automationexercise.com/api/getUserDetailByEmail?email=furkan.test.17967273593991%40example.com -> 200 (872 ms)
+HTTP 200 (872 ms)
+Date: Tue, 08 Dec 2026 10:56:03 GMT
+Content-Type: text/html; charset=utf-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+vary: Accept,Cookie,Accept-Encoding
+referrer-policy: same-origin
+x-frame-options: DENY
+x-content-type-options: nosniff
+allow: OPTIONS, POST, GET, DELETE, PUT
+x-powered-by: Phusion Passenger(R) 6.2.2
+status: 200 OK
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server: cloudflare
+cf-cache-status: DYNAMIC
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=yhnic%2FMaYeObSw%2B%2B4hqN63NiAAkF%2F2ro1%2BEtodVcJSABT2IOsVKjZzfo7ya%2BKCSHyAt%2BvyfaGsO0DsOi08Xyzp4JpULoGWI1920eix5%2FXPHyz0x%2FOsF8oZ9H8p4ttGxXm%2BUyK%2FxP%2FIxm"}]}
+Content-Encoding: gzip
+CF-RAY: a66b3dc0eea2dbc8-FRA
+alt-svc: h3=":443"; ma=86400
+
+{"responseCode": 200, "user": {"id": 3368859, "name": "user_kqzask", "email": "furkan.test.17967273593991@example.com", "title": "Mr", "birth_day": "10", "birth_month": "May", "birth_year": "1995", "first_name": "Furkan", "last_name": "Test", "company": "Testinium", "address1": "Test Sokak 1", "address2": "Daire 2", "country": "India", "state": "Istanbul", "city": "Istanbul", "zipcode": "34000"}}
+[HTTP] PUT https://automationexercise.com/api/updateAccount -> 200 (932 ms)
+HTTP 200 (932 ms)
+Date: Tue, 08 Dec 2026 10:56:04 GMT
+Content-Type: text/html; charset=utf-8
+Content-Length: 49
+Connection: keep-alive
+vary: Accept,Cookie
+referrer-policy: same-origin
+x-frame-options: DENY
+x-content-type-options: nosniff
+allow: OPTIONS, PUT
+x-powered-by: Phusion Passenger(R) 6.2.2
+status: 200 OK
+Server: cloudflare
+cf-cache-status: DYNAMIC
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=gN%2B2mAIS5q%2FjpGV%2F7BmQcDMqfnrPMWw2IZprX3Y6cBrsqBWrFW9VYZb0E7ZlZM3O%2FXt%2BwUFpS93l82wfwDEejZTTAkahtf%2BDahM3GEg36L8TFQDeeljUovhvPTH3QF1Cb7db4AnXZ7w9"}]}
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+CF-RAY: a66b3dc6bdd8dc5a-FRA
+alt-svc: h3=":443"; ma=86400
+
+{"responseCode": 200, "message": "User updated!"}
+[HTTP] GET https://automationexercise.com/api/getUserDetailByEmail?email=furkan.test.17967273593991%40example.com -> 200 (869 ms)
+HTTP 200 (869 ms)
+Date: Tue, 08 Dec 2026 10:56:05 GMT
+Content-Type: text/html; charset=utf-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+vary: Accept,Cookie,Accept-Encoding
+referrer-policy: same-origin
+x-frame-options: DENY
+x-content-type-options: nosniff
+allow: OPTIONS, POST, GET, DELETE, PUT
+x-powered-by: Phusion Passenger(R) 6.2.2
+status: 200 OK
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server: cloudflare
+cf-cache-status: DYNAMIC
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=zcS43gEAwuzm6FGf5ybt4HfVWWzLsvLnCPDsRPveevfNM%2F5ydrBN7Kj44CfY1oNLjuMl%2BWKboOgLfd5H%2F3Trwf6t3DEW3zu88ttfYsUHXxTxrelUSTmyWNA5ab3hj0JPl%2FpJQncTQ4Vx"}]}
+Content-Encoding: gzip
+CF-RAY: a66b3dccdfa9928d-FRA
+alt-svc: h3=":443"; ma=86400
+
+{"responseCode": 200, "user": {"id": 3368859, "name": "user_kqzask_guncel", "email": "furkan.test.17967273593991@example.com", "title": "Mr", "birth_day": "10", "birth_month": "May", "birth_year": "1995", "first_name": "Furkan", "last_name": "Test", "company": "Testinium", "address1": "Test Sokak 1", "address2": "Daire 2", "country": "India", "state": "Istanbul", "city": "Ankara", "zipcode": "34000"}}
+[HTTP] DELETE https://automationexercise.com/api/deleteAccount -> 200 (901 ms)
+HTTP 200 (901 ms)
+Date: Tue, 08 Dec 2026 10:56:06 GMT
+Content-Type: text/html; charset=utf-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+vary: Accept,Cookie
+referrer-policy: same-origin
+x-frame-options: DENY
+x-content-type-options: nosniff
+allow: OPTIONS, DELETE
+x-powered-by: Phusion Passenger(R) 6.2.2
+status: 200 OK
+Server: cloudflare
+cf-cache-status: DYNAMIC
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=wA4S9jhXy5jlcuev0psoY%2BN41Neg0apJWZWsZ23Pn4I2Wig1Hnu4m64yiMx6lw3pa06XZLftptznChhiqqCs8JqIAbspS3N4TwAPNZ%2FsTOFqAKCjAcab4gQ1WnhfoOF44EuCopA0HARW"}]}
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Content-Encoding: gzip
+CF-RAY: a66b3dd2afda9137-FRA
+alt-svc: h3=":443"; ma=86400
+
+{"responseCode": 200, "message": "Account deleted!"}
+[HTTP] POST https://automationexercise.com/api/verifyLogin -> 200 (889 ms)
+HTTP 200 (889 ms)
+Date: Tue, 08 Dec 2026 10:56:07 GMT
+Content-Type: text/html; charset=utf-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+vary: Accept,Cookie
+referrer-policy: same-origin
+x-frame-options: DENY
+x-content-type-options: nosniff
+allow: OPTIONS, POST, GET, DELETE, PUT
+x-powered-by: Phusion Passenger(R) 6.2.2
+status: 200 OK
+Server: cloudflare
+cf-cache-status: DYNAMIC
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=8ihymDKG61H9wrxC7zPbW1zG0D53hPqZw0akMFANnCwF%2BE8ICG9HCVjXGkvK6eNR8CVeW31JZYSfGs%2BHDsX%2BKnlCv0Rd4qxJOrGNY33%2FINuFn7kh5ZQOlc%2BhtRqkEezSJxAu7wxQ6lJe"}]}
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Content-Encoding: gzip
+CF-RAY: a66b3dd879e2377c-FRA
+alt-svc: h3=":443"; ma=86400
+
+{"responseCode": 404, "message": "User not found!"}
+[TEMIZLIK] Tamam: AE-E2E kullanicisini sil: furkan.test.17967273593991@example.com
+[HTTP] POST https://automationexercise.com/api/verifyLogin -> 200 (362 ms)
+HTTP 200 (362 ms)
+Date: Tue, 08 Dec 2026 10:56:07 GMT
+Content-Type: text/html; charset=utf-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+vary: Accept,Cookie,Accept-Encoding
+referrer-policy: same-origin
+x-frame-options: DENY
+x-content-type-options: nosniff
+allow: OPTIONS, POST, GET, DELETE, PUT
+x-powered-by: Phusion Passenger(R) 6.2.2
+status: 200 OK
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server: cloudflare
+cf-cache-status: DYNAMIC
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=xMplfsKm7cQWa4Jtkk2yaP1PEzCdpXbubCaHkWfkH8ID%2B2C%2FAfuYsJS%2BMp3nTeIj17UIu7mGT9EgxTAnMmzCLvEhpsnScG0mK%2FVpQ%2Bf7X1OTirO%2F%2BR7HDPzM9qQtQlGstBLvBWxtdq8%2F"}]}
+Content-Encoding: gzip
+CF-RAY: a66b3ddf6ce58f40-FRA
+alt-svc: h3=":443"; ma=86400
+
+{"responseCode": 400, "message": "Bad request, email or password parameter is missing in POST request."}
+[HTTP] POST https://automationexercise.com/api/verifyLogin -> 200 (882 ms)
+HTTP 200 (882 ms)
+Date: Tue, 08 Dec 2026 10:56:08 GMT
+Content-Type: text/html; charset=utf-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+vary: Accept,Cookie
+referrer-policy: same-origin
+x-frame-options: DENY
+x-content-type-options: nosniff
+allow: OPTIONS, POST, GET, DELETE, PUT
+x-powered-by: Phusion Passenger(R) 6.2.2
+status: 200 OK
+Server: cloudflare
+cf-cache-status: DYNAMIC
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=kM%2FrWk1kN2HNefF1NAgvDve9GsyPSt7MAzxzOLpfzLUFn8%2B2oYI7hw6uBfGMuNH3wivDyOsKhDYaI4LjGlAlO7fXPlR6E1Yj0xI%2BEep4kCL1PUf7Vxp%2F4MCuOFdMl9HwFiCb9rNxU0xL"}]}
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Content-Encoding: gzip
+CF-RAY: a66b3de20ca3fa81-FRA
+alt-svc: h3=":443"; ma=86400
+
+{"responseCode": 404, "message": "User not found!"}
+[HTTP] POST https://automationexercise.com/api/createAccount -> 200 (921 ms)
+HTTP 200 (921 ms)
+Date: Tue, 08 Dec 2026 10:56:09 GMT
+Content-Type: text/html; charset=utf-8
+Content-Length: 49
+Connection: keep-alive
+vary: Accept,Cookie
+referrer-policy: same-origin
+x-frame-options: DENY
+x-content-type-options: nosniff
+allow: OPTIONS, POST
+x-powered-by: Phusion Passenger(R) 6.2.2
+status: 200 OK
+Server: cloudflare
+cf-cache-status: DYNAMIC
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=yVLJJh6w8K9369FoHE7T9X%2FeYjq8TB7lZ0byZOiWp5G1Th4qqwKOLskFCCPw9Pg2zixSwAifAivz7oig8lWWTresSMrHsqPpDMUVDsrUJPHyu5LvRqTf3ny0igoZQUbDm1xskSH97AML"}]}
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+CF-RAY: a66b3de7dd0165ce-FRA
+alt-svc: h3=":443"; ma=86400
+
+{"responseCode": 201, "message": "User created!"}
+[HTTP] POST https://automationexercise.com/api/createAccount -> 200 (395 ms)
+HTTP 200 (395 ms)
+Date: Tue, 08 Dec 2026 10:56:10 GMT
+Content-Type: text/html; charset=utf-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+vary: Accept,Cookie
+referrer-policy: same-origin
+x-frame-options: DENY
+x-content-type-options: nosniff
+allow: POST, OPTIONS
+x-powered-by: Phusion Passenger(R) 6.2.2
+status: 200 OK
+Server: cloudflare
+cf-cache-status: DYNAMIC
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=pkOOxOpHKWFqYAOeKGdKcB%2ButU4e7p4jKdHuieqyW80Yy%2BcN6hTXnV2WsAD3gu5nkdl3%2BlHgkEQYVLT56hZYCd2vdx2yiDoVZlwpujNJgiKXOpBHdcYi18djPlbHVLNJUTo%2BbphJ9Xx1"}]}
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Content-Encoding: gzip
+CF-RAY: a66b3dedddc9d859-FRA
+alt-svc: h3=":443"; ma=86400
+
+{"responseCode": 400, "message": "Email already exists!"}
+[HTTP] DELETE https://automationexercise.com/api/deleteAccount -> 200 (438 ms)
+HTTP 200 (438 ms)
+Date: Tue, 08 Dec 2026 10:56:10 GMT
+Content-Type: text/html; charset=utf-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+vary: Accept,Cookie
+referrer-policy: same-origin
+x-frame-options: DENY
+x-content-type-options: nosniff
+allow: OPTIONS, DELETE
+x-powered-by: Phusion Passenger(R) 6.2.2
+status: 200 OK
+Server: cloudflare
+cf-cache-status: DYNAMIC
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=jD9n8l%2FzYTcFOvztT9mjFGtECfhUHetGqWSZj60k4rR8f7ftnESnSnJW1HaicWUkRo9g%2Bv9UAZ%2BW5tSfPesXPrTecOYIo61g65BxXo6Z90fdevSCvYLSo6RqE55zJZ1u%2FSLgYBzamE2e"}]}
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Content-Encoding: gzip
+CF-RAY: a66b3df0af919199-FRA
+alt-svc: h3=":443"; ma=86400
+
+{"responseCode": 200, "message": "Account deleted!"}
+[TEMIZLIK] Tamam: AE kullanicisini sil: furkan.test.17967273706906@example.com
+[HTTP] POST https://automationexercise.com/api/createAccount -> 200 (862 ms)
+HTTP 200 (862 ms)
+Date: Tue, 08 Dec 2026 10:56:11 GMT
+Content-Type: text/html; charset=utf-8
+Content-Length: 49
+Connection: keep-alive
+vary: Accept,Cookie
+referrer-policy: same-origin
+x-frame-options: DENY
+x-content-type-options: nosniff
+allow: POST, OPTIONS
+x-powered-by: Phusion Passenger(R) 6.2.2
+status: 200 OK
+Server: cloudflare
+cf-cache-status: DYNAMIC
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=uR5gOe%2FzAzvwJNVkk49UTS07GGS2cjZm5vA%2B7BLheBs3UOCFzwgZ1Yje4U8xcKYpMdnIdoyrHpcHWeNzvyBLcPZiFBiSwGZ722pjfRo4wfFGCj1mB139fdnoDzarBn%2Flym0YJmQFkSik"}]}
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+CF-RAY: a66b3df39a1cd350-FRA
+alt-svc: h3=":443"; ma=86400
+
+{"responseCode": 201, "message": "User created!"}
+[HTTP] DELETE https://automationexercise.com/api/deleteAccount -> 200 (378 ms)
+HTTP 200 (378 ms)
+Date: Tue, 08 Dec 2026 10:56:11 GMT
+Content-Type: text/html; charset=utf-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+vary: Accept,Cookie
+referrer-policy: same-origin
+x-frame-options: DENY
+x-content-type-options: nosniff
+allow: OPTIONS, DELETE
+x-powered-by: Phusion Passenger(R) 6.2.2
+status: 200 OK
+Server: cloudflare
+cf-cache-status: DYNAMIC
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=pQnLP19kpuGx8tqZx1Np4JWk68liJH7rgfaHgoCg2GRHvEjwaUq36nD1KyrIYcwHoscHBqQ7y%2Bio%2Fbp5kgjhTEi2OJgVDRt1%2FT3fvZOUhX9mVrBrOFVbKjpxifvfZYGnCpYndCGW9ace"}]}
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Content-Encoding: gzip
+CF-RAY: a66b3df95f034d85-FRA
+alt-svc: h3=":443"; ma=86400
+
+{"responseCode": 200, "message": "Account deleted!"}
+[TEMIZLIK] Tamam: AE kullanicisini sil: furkan.test.17967273725548@example.com
+[HTTP] POST https://automationexercise.com/api/createAccount -> 200 (835 ms)
+HTTP 200 (835 ms)
+Date: Tue, 08 Dec 2026 10:56:12 GMT
+Content-Type: text/html; charset=utf-8
+Content-Length: 49
+Connection: keep-alive
+vary: Accept,Cookie
+referrer-policy: same-origin
+x-frame-options: DENY
+x-content-type-options: nosniff
+allow: OPTIONS, POST
+x-powered-by: Phusion Passenger(R) 6.2.2
+status: 200 OK
+Server: cloudflare
+cf-cache-status: DYNAMIC
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=LKV%2F7CRNP3VIA%2Fs0OA0B66TPFc440Z6ww8Xaws5D8yU%2Fsowzj9Kljo%2BMPiGCBgZ5kXgzb2b65egBPsXgPzsszt%2Fdy6QBSCR6HffR%2Bw2D%2FdqBfykcBGRXTjX%2FqCOi57m1va7BGHYo5OKC"}]}
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+CF-RAY: a66b3dfbfb1807da-FRA
+alt-svc: h3=":443"; ma=86400
+
+{"responseCode": 201, "message": "User created!"}
+[HTTP] POST https://automationexercise.com/api/verifyLogin -> 200 (351 ms)
+HTTP 200 (351 ms)
+Date: Tue, 08 Dec 2026 10:56:13 GMT
+Content-Type: text/html; charset=utf-8
+Content-Length: 48
+Connection: keep-alive
+vary: Accept,Cookie
+referrer-policy: same-origin
+x-frame-options: DENY
+x-content-type-options: nosniff
+allow: DELETE, POST, OPTIONS, PUT, GET
+x-powered-by: Phusion Passenger(R) 6.2.2
+status: 200 OK
+Server: cloudflare
+cf-cache-status: DYNAMIC
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=MsUJOlp%2FqrEADk0STnSJvGGy6tlE3f96B7nVN88AH0RjLJESFa6CNeMWEM1RWNUMg%2BcSEhEy2RbBgxTpH0Orb4ilVoVaqUaWD36GfwthjqunGkrjQW9%2FFL%2Bcsz17GMVpuvs9CbSL%2Bqfa"}]}
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+CF-RAY: a66b3e017e16d39d-FRA
+alt-svc: h3=":443"; ma=86400
+
+{"responseCode": 200, "message": "User exists!"}
+[HTTP] DELETE https://automationexercise.com/api/deleteAccount -> 200 (914 ms)
+HTTP 200 (914 ms)
+Date: Tue, 08 Dec 2026 10:56:14 GMT
+Content-Type: text/html; charset=utf-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+vary: Accept,Cookie
+referrer-policy: same-origin
+x-frame-options: DENY
+x-content-type-options: nosniff
+allow: OPTIONS, DELETE
+x-powered-by: Phusion Passenger(R) 6.2.2
+status: 200 OK
+Server: cloudflare
+cf-cache-status: DYNAMIC
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=nW8LExJb4W0Yf0NGNYjlTpNz9j4ErjlgBHGxsHU%2FAkPD9KmbTOoHmB9tAuoywYPuItF4pOoO2sRFjb%2F0%2BbBiAsMiNCFFwMqRX2l9PzoiAISSRBCAbF4zRG8pr6gMvMAk26sPHNL423sy"}]}
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Content-Encoding: gzip
+CF-RAY: a66b3e040ddcd29d-FRA
+alt-svc: h3=":443"; ma=86400
+
+{"responseCode": 200, "message": "Account deleted!"}
+[TEMIZLIK] Tamam: AE kullanicisini sil: furkan.test.179672737391310@example.com
+[HTTP] POST https://automationexercise.com/api/createAccount -> 200 (926 ms)
+HTTP 200 (926 ms)
+Date: Tue, 08 Dec 2026 10:56:15 GMT
+Content-Type: text/html; charset=utf-8
+Content-Length: 49
+Connection: keep-alive
+vary: Accept,Cookie
+referrer-policy: same-origin
+x-frame-options: DENY
+x-content-type-options: nosniff
+allow: OPTIONS, POST
+x-powered-by: Phusion Passenger(R) 6.2.2
+status: 200 OK
+Server: cloudflare
+cf-cache-status: DYNAMIC
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=Aut62hWX8q9eAB4eV%2BvVMrSG7rIoi1a6XW80q6l%2BJazu%2BPC6%2BZjjACBVf3WJ%2Fq5DO6mLDY%2FzzEyTMIQXMbNtfsqGXILnfv6qNHM%2FFX2lmn1YQd%2BpQjpeICHiJFoqBcjMya8DoyF0Sgc2"}]}
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+CF-RAY: a66b3e09ec5e73a1-FRA
+alt-svc: h3=":443"; ma=86400
+
+{"responseCode": 201, "message": "User created!"}
+[HTTP] GET https://automationexercise.com/api/getUserDetailByEmail?email=furkan.test.179672737614312%40example.com -> 200 (1019 ms)
+HTTP 200 (1019 ms)
+Date: Tue, 08 Dec 2026 10:56:16 GMT
+Content-Type: text/html; charset=utf-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+vary: Accept,Cookie,Accept-Encoding
+referrer-policy: same-origin
+x-frame-options: DENY
+x-content-type-options: nosniff
+allow: GET, OPTIONS, PUT, DELETE, POST
+x-powered-by: Phusion Passenger(R) 6.2.2
+status: 200 OK
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server: cloudflare
+cf-cache-status: DYNAMIC
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=%2Frd6yYNNj9hT4AmsuIP9kUKaWlvRiMVG2UJgePOfYjZepFlLCmAYlgFB3NvWXK7Lt2k0oP76hDFqGFWY0Q9IGbClpZ3mpruW%2FVi7KjzRL28yRGAtwIFP4YRPjv8LcNP4OAypvbHRhlHM"}]}
+Content-Encoding: gzip
+CF-RAY: a66b3e0fde096444-FRA
+alt-svc: h3=":443"; ma=86400
+
+{"responseCode": 200, "user": {"id": 3368864, "name": "user_ubbskt", "email": "furkan.test.179672737614312@example.com", "title": "Mr", "birth_day": "10", "birth_month": "May", "birth_year": "1995", "first_name": "Furkan", "last_name": "Test", "company": "Testinium", "address1": "Test Sokak 1", "address2": "Daire 2", "country": "India", "state": "Istanbul", "city": "Istanbul", "zipcode": "34000"}}
+[HTTP] DELETE https://automationexercise.com/api/deleteAccount -> 200 (806 ms)
+HTTP 200 (806 ms)
+Date: Tue, 08 Dec 2026 10:56:17 GMT
+Content-Type: text/html; charset=utf-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+vary: Accept,Cookie
+referrer-policy: same-origin
+x-frame-options: DENY
+x-content-type-options: nosniff
+allow: OPTIONS, DELETE
+x-powered-by: Phusion Passenger(R) 6.2.2
+status: 200 OK
+Server: cloudflare
+cf-cache-status: DYNAMIC
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=ZiFVF9jMZaeJ2I7j0JIHy4prIdGCdwf3RC2wdgXN%2BIazDC5E6DNgCcM06jJonO%2BbCDi8dlfCZPvF2o2iRiVvZWVQyFRc33scG1796ZXQawpSqLIxJCuyOmhvsAFQJgAylk2h3uBoi6Q7"}]}
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Content-Encoding: gzip
+CF-RAY: a66b3e168e78199e-FRA
+alt-svc: h3=":443"; ma=86400
+
+{"responseCode": 200, "message": "Account deleted!"}
+[TEMIZLIK] Tamam: AE kullanicisini sil: furkan.test.179672737614312@example.com
+[HTTP] POST https://automationexercise.com/api/createAccount -> 200 (858 ms)
+HTTP 200 (858 ms)
+Date: Tue, 08 Dec 2026 10:56:17 GMT
+Content-Type: text/html; charset=utf-8
+Content-Length: 49
+Connection: keep-alive
+vary: Accept,Cookie
+referrer-policy: same-origin
+x-frame-options: DENY
+x-content-type-options: nosniff
+allow: OPTIONS, POST
+x-powered-by: Phusion Passenger(R) 6.2.2
+status: 200 OK
+Server: cloudflare
+cf-cache-status: DYNAMIC
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=f1fcrPibTC2C3dv6hZi9kr02z5T7abMS4tOrWpYGzfpCBAOLZ8bHQhcTCF4NM1nOO2mzUpDJGZHTUUdGGJWLk2jfqmsq6OXZfYsv%2BrMJGp91tMSDW5OHTddjFXlRsjfe1ub05kbc2Gcq"}]}
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+CF-RAY: a66b3e1bca21916e-FRA
+alt-svc: h3=":443"; ma=86400
+
+{"responseCode": 201, "message": "User created!"}
+[HTTP] POST https://automationexercise.com/api/verifyLogin -> 200 (858 ms)
+HTTP 200 (858 ms)
+Date: Tue, 08 Dec 2026 10:56:18 GMT
+Content-Type: text/html; charset=utf-8
+Content-Length: 48
+Connection: keep-alive
+vary: Accept,Cookie
+referrer-policy: same-origin
+x-frame-options: DENY
+x-content-type-options: nosniff
+allow: DELETE, POST, OPTIONS, PUT, GET
+x-powered-by: Phusion Passenger(R) 6.2.2
+status: 200 OK
+Server: cloudflare
+cf-cache-status: DYNAMIC
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=%2B41ybXp06E8zemZYRSe5BSCZGh9%2BoSSxQbxjNTTzcA7bNK7DEKn%2Fvh5Uq6VoNZzOXYro%2BadL8IThfVapvjEyvigerq0Z9lubAvmYn9%2FNy1z4uopwHsgZv7PLMWIIhGipoXEOBjeZbVpn"}]}
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+CF-RAY: a66b3e215df40ecf-FRA
+alt-svc: h3=":443"; ma=86400
+
+{"responseCode": 200, "message": "User exists!"}
+[HTTP] POST https://automationexercise.com/api/verifyLogin -> 200 (871 ms)
+HTTP 200 (871 ms)
+Date: Tue, 08 Dec 2026 10:56:19 GMT
+Content-Type: text/html; charset=utf-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+vary: Accept,Cookie
+referrer-policy: same-origin
+x-frame-options: DENY
+x-content-type-options: nosniff
+allow: OPTIONS, POST, GET, DELETE, PUT
+x-powered-by: Phusion Passenger(R) 6.2.2
+status: 200 OK
+Server: cloudflare
+cf-cache-status: DYNAMIC
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=qzxEp%2F3eKMFNM%2BGKI1QIO4zQLsC9S%2B0oQWotVXP4T7yLso4OM4BWk5whQS1DorO87w80hakmdAgltdqJGzw3lg%2FvUfTESfV3DEmqmty8Qz2xpOMPCPeOU%2F0xnFyl7JJ57OUWXMICuaMA"}]}
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Content-Encoding: gzip
+CF-RAY: a66b3e26fca55d73-FRA
+alt-svc: h3=":443"; ma=86400
+
+{"responseCode": 404, "message": "User not found!"}
+[HTTP] POST https://automationexercise.com/api/verifyLogin -> 200 (326 ms)
+HTTP 200 (326 ms)
+Date: Tue, 08 Dec 2026 10:56:20 GMT
+Content-Type: text/html; charset=utf-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+vary: Accept,Cookie
+referrer-policy: same-origin
+x-frame-options: DENY
+x-content-type-options: nosniff
+allow: OPTIONS, POST, GET, DELETE, PUT
+x-powered-by: Phusion Passenger(R) 6.2.2
+status: 200 OK
+Server: cloudflare
+cf-cache-status: DYNAMIC
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=xnMhovlhHIecDVgXTKcxqzYqeogg5YN4teRnD0Rs%2BzU92fvMxf4tvb7Lli%2BeZJiRbBEK3DE6b%2BXsgObyirzj3iCZ3x%2BUjinTLZmqNYyzfWsa0ZcjItfFsV2bsI83PScOYOh%2FEGzdXH1p"}]}
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Content-Encoding: gzip
+CF-RAY: a66b3e2c985865b8-FRA
+alt-svc: h3=":443"; ma=86400
+
+{"responseCode": 404, "message": "User not found!"}
+[HTTP] POST https://automationexercise.com/api/verifyLogin -> 200 (554 ms)
+HTTP 200 (554 ms)
+Date: Tue, 08 Dec 2026 10:56:20 GMT
+Content-Type: text/html; charset=utf-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+vary: Accept,Cookie
+referrer-policy: same-origin
+x-frame-options: DENY
+x-content-type-options: nosniff
+allow: GET, OPTIONS, PUT, DELETE, POST
+x-powered-by: Phusion Passenger(R) 6.2.2
+status: 200 OK
+Server: cloudflare
+cf-cache-status: DYNAMIC
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=8pR0pYVjRIDDAjP1XIOesQ2ToOHUFnjV3I6VW4R5etpLHxyw%2BD%2FR30EuonlRkdmoq5qSYMkv3IgrjKj%2Ftmeo1oV7qyq%2Fz2QlyVpXa0Lni1sdzCQ%2BZTtcpDsz0RTWR2ITEvmkX1VwedQl"}]}
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Content-Encoding: gzip
+CF-RAY: a66b3e2eefea5c8d-FRA
+alt-svc: h3=":443"; ma=86400
+
+{"responseCode": 404, "message": "User not found!"}
+[HTTP] POST https://automationexercise.com/api/verifyLogin -> 200 (1365 ms)
+HTTP 200 (1365 ms)
+Date: Tue, 08 Dec 2026 10:56:22 GMT
+Content-Type: text/html; charset=utf-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+vary: Accept,Cookie
+referrer-policy: same-origin
+x-frame-options: DENY
+x-content-type-options: nosniff
+allow: OPTIONS, GET, POST, DELETE, PUT
+x-powered-by: Phusion Passenger(R) 6.2.2
+status: 200 OK
+Server: cloudflare
+cf-cache-status: DYNAMIC
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=anPmVhY8OrIatTWbevaaGm69yOKlGRtqnj62qtTyWMIlbRr3ZHW185hdbxl5WvBLW0kk5v6gSuEKwf8eQOfWyGTCM7pWqKjeyacak48yJHj0vrnFIP9EqmPlIQTpUL9fdEjPkf0HMmGF"}]}
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Content-Encoding: gzip
+CF-RAY: a66b3e32ad13d2f7-FRA
+alt-svc: h3=":443"; ma=86400
+
+{"responseCode": 404, "message": "User not found!"}
+[HTTP] POST https://automationexercise.com/api/verifyLogin -> 200 (646 ms)
+HTTP 200 (646 ms)
+Date: Tue, 08 Dec 2026 10:56:22 GMT
+Content-Type: text/html; charset=utf-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+vary: Accept,Cookie
+referrer-policy: same-origin
+x-frame-options: DENY
+x-content-type-options: nosniff
+allow: GET, OPTIONS, PUT, DELETE, POST
+x-powered-by: Phusion Passenger(R) 6.2.2
+status: 200 OK
+Server: cloudflare
+cf-cache-status: DYNAMIC
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=3RVI1liJ6ifLzXJqoKUtjmkWtsPpfRF8jyesYRF571Iv1DofG8TyeHnBLTheXAJZ%2BfdVNeWxqw34G8ivbklmyrdggKLy8mc7ZIN7mJ6sFCetdQpq8%2F7QmO%2FJSk4RNYtBW8XybsOFdhyk"}]}
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Content-Encoding: gzip
+CF-RAY: a66b3e3b8de314e2-FRA
+alt-svc: h3=":443"; ma=86400
+
+{"responseCode": 404, "message": "User not found!"}
+[HTTP] POST https://automationexercise.com/api/searchProduct -> 200 (827 ms)
+HTTP 200 (827 ms)
+Date: Tue, 08 Dec 2026 10:56:24 GMT
+Content-Type: text/html; charset=utf-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+vary: Accept,Cookie,Accept-Encoding
+referrer-policy: same-origin
+x-frame-options: DENY
+x-content-type-options: nosniff
+allow: OPTIONS, POST, GET, DELETE, PUT
+x-powered-by: Phusion Passenger(R) 6.2.2
+status: 200 OK
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server: cloudflare
+cf-cache-status: DYNAMIC
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=qajiQsLadlCG6K%2FSYccg0dbBEJN4oxSqeXuG3gA0mcHGIekH7E94P%2FF9ejs1i5%2BnTH43SMgnufyzcxyARsup9LlJ8jSBL%2Fdx1sx8wsZErQlNyKz0dQ89iuiDi%2FLUuwv4d4gxJc5d9Fx1"}]}
+Content-Encoding: gzip
+CF-RAY: a66b3e426a0f284f-FRA
+alt-svc: h3=":443"; ma=86400
+
+{"responseCode": 200, "products": [{"id": 33, "name": "Soft Stretch Jeans", "price": "Rs. 799", "brand": "Polo", "category": {"usertype": {"usertype": "Men"}, "category": "Jeans"}}, {"id": 35, "name": "Regular Fit Straight Jeans", "price": "Rs. 1200", "brand": "H&M", "category": {"usertype": {"usertype": "Men"}, "category": "Jeans"}}, {"id": 37, "name": "Grunt Blue Slim Fit Jeans", "price": "Rs. 1400", "brand": "Polo", "category": {"usertype": {"usertype": "Men"}, "category": "Jeans"}}]}
+[HTTP] POST https://automationexercise.com/api/searchProduct -> 200 (945 ms)
+HTTP 200 (945 ms)
+Date: Tue, 08 Dec 2026 10:56:25 GMT
+Content-Type: text/html; charset=utf-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+vary: Accept,Cookie,Accept-Encoding
+referrer-policy: same-origin
+x-frame-options: DENY
+x-content-type-options: nosniff
+allow: POST, GET, OPTIONS, DELETE, PUT
+x-powered-by: Phusion Passenger(R) 6.2.2
+status: 200 OK
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server: cloudflare
+cf-cache-status: DYNAMIC
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=BiaYeypraB1XzKuO0yLrnA1%2FKZFl%2FhTjl9Nh70D3rQ8%2BFR2MWKaLz%2BhrzAC5jSnJ6UsrIIPiVbb9r6p4lVMvbXKZ%2Bjy%2B68k1mfKCa9HizTI9oEFru4mjJkv25bwifyXgFLpoGo7hptZU"}]}
+Content-Encoding: gzip
+CF-RAY: a66b3e47e891366f-FRA
+alt-svc: h3=":443"; ma=86400
+
+{"responseCode": 200, "products": [{"id": 33, "name": "Soft Stretch Jeans", "price": "Rs. 799", "brand": "Polo", "category": {"usertype": {"usertype": "Men"}, "category": "Jeans"}}, {"id": 35, "name": "Regular Fit Straight Jeans", "price": "Rs. 1200", "brand": "H&M", "category": {"usertype": {"usertype": "Men"}, "category": "Jeans"}}, {"id": 37, "name": "Grunt Blue Slim Fit Jeans", "price": "Rs. 1400", "brand": "Polo", "category": {"usertype": {"usertype": "Men"}, "category": "Jeans"}}]}
+[HTTP] POST https://automationexercise.com/api/searchProduct -> 200 (856 ms)
+HTTP 200 (856 ms)
+Date: Tue, 08 Dec 2026 10:56:26 GMT
+Content-Type: text/html; charset=utf-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+vary: Accept,Cookie,Accept-Encoding
+referrer-policy: same-origin
+x-frame-options: DENY
+x-content-type-options: nosniff
+allow: OPTIONS, POST, GET, DELETE, PUT
+x-powered-by: Phusion Passenger(R) 6.2.2
+status: 200 OK
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server: cloudflare
+cf-cache-status: DYNAMIC
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=NrJPXSn238r6ySerwfnEUbWzdCWioh1%2BHpKb9UWwnD11bDwsY6gprsJohlmFVgoi0%2BVplVZ%2FMrzYyuG1YAhd21TRHu%2BeosBM%2Ffx1rgC8VHfdrXrZcDcdoTpQMOVMfFYW5p4THRO5wc%2F5"}]}
+Content-Encoding: gzip
+CF-RAY: a66b3e4e1d45dbf0-FRA
+alt-svc: h3=":443"; ma=86400
+
+{"responseCode": 200, "products": [{"id": 1, "name": "Blue Top", "price": "Rs. 500", "brand": "Polo", "category": {"usertype": {"usertype": "Women"}, "category": "Tops"}}, {"id": 5, "name": "Winter Top", "price": "Rs. 600", "brand": "Mast & Harbour", "category": {"usertype": {"usertype": "Women"}, "category": "Tops"}}, {"id": 6, "name": "Summer White Top", "price": "Rs. 400", "brand": "H&M", "category": {"usertype": {"usertype": "Women"}, "category": "Tops"}}, {"id": 7, "name": "Madame Top For Women", "price": "Rs. 1000", "brand": "Madame", "category": {"usertype": {"usertype": "Women"}, "category": "Tops"}}, {"id": 8, "name": "Fancy Green Top", "price": "Rs. 700", "brand": "
+... (1637 karakter kisaltildi)
+[HTTP] POST https://automationexercise.com/api/searchProduct -> 200 (955 ms)
+HTTP 200 (955 ms)
+Date: Tue, 08 Dec 2026 10:56:27 GMT
+Content-Type: text/html; charset=utf-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+vary: Accept,Cookie,Accept-Encoding
+referrer-policy: same-origin
+x-frame-options: DENY
+x-content-type-options: nosniff
+allow: DELETE, POST, OPTIONS, PUT, GET
+x-powered-by: Phusion Passenger(R) 6.2.2
+status: 200 OK
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server: cloudflare
+cf-cache-status: DYNAMIC
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=FSfEAirrzc%2BB6J51k9tP7lek5iRueyn4DXorm5Un9hgr%2FFhF075T4KychqlBY%2BQDy56K9izzaKuzr2Fd9yi4cn5eKkfXMEAUKBIN3eh7enAPG5CKS6PO5qkbLqT%2FlJ%2FpzOih%2BicbjYzT"}]}
+Content-Encoding: gzip
+CF-RAY: a66b3e53db8b4d8f-FRA
+alt-svc: h3=":443"; ma=86400
+
+{"responseCode": 200, "products": [{"id": 2, "name": "Men Tshirt", "price": "Rs. 400", "brand": "H&M", "category": {"usertype": {"usertype": "Men"}, "category": "Tshirts"}}, {"id": 28, "name": "Pure Cotton V-Neck T-Shirt", "price": "Rs. 1299", "brand": "H&M", "category": {"usertype": {"usertype": "Men"}, "category": "Tshirts"}}, {"id": 29, "name": "Green Side Placket Detail T-Shirt", "price": "Rs. 1000", "brand": "Polo", "category": {"usertype": {"usertype": "Men"}, "category": "Tshirts"}}, {"id": 30, "name": "Premium Polo T-Shirts", "price": "Rs. 1500", "brand": "Polo", "category": {"usertype": {"usertype": "Men"}, "category": "Tshirts"}}, {"id": 31, "name": "Pure Cotton Neo
+... (299 karakter kisaltildi)
+[HTTP] POST https://automationexercise.com/api/searchProduct -> 200 (1229 ms)
+HTTP 200 (1229 ms)
+Date: Tue, 08 Dec 2026 10:56:28 GMT
+Content-Type: text/html; charset=utf-8
+Content-Length: 37
+Connection: keep-alive
+vary: Accept,Cookie
+referrer-policy: same-origin
+x-frame-options: DENY
+x-content-type-options: nosniff
+allow: POST, GET, OPTIONS, DELETE, PUT
+x-powered-by: Phusion Passenger(R) 6.2.2
+status: 200 OK
+Server: cloudflare
+cf-cache-status: DYNAMIC
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=VC77F3P1ps4VuQPQfN9RxIwZQU48iZhA45hudd8o2DYZGCs73gjPIgMVGfUx75Xhuw11WIJO7ZNZ0nvowYj3KUz6Z8GliVDfcVbMaL5DYkztWjmNwb0NzPeReiNLxBR8wOXqFJreHLaQ"}]}
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+CF-RAY: a66b3e5a1e99e093-FRA
+alt-svc: h3=":443"; ma=86400
+
+{"responseCode": 200, "products": []}
+[HTTP] DELETE https://automationexercise.com/api/deleteAccount -> 200 (1074 ms)
+HTTP 200 (1074 ms)
+Date: Tue, 08 Dec 2026 10:56:29 GMT
+Content-Type: text/html; charset=utf-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+vary: Accept,Cookie
+referrer-policy: same-origin
+x-frame-options: DENY
+x-content-type-options: nosniff
+allow: OPTIONS, DELETE
+x-powered-by: Phusion Passenger(R) 6.2.2
+status: 200 OK
+Server: cloudflare
+cf-cache-status: DYNAMIC
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=ZDCkzj8KDgT8ZO1B%2FS8CFmf7y7hzxi%2FpIcd%2BrWduHlHJpoengCAtPhl5564GkrCVfu0kh4AGha2roFvhTmP7D8%2BQueTuidwM8kL0rEmo7%2BFFjQZ33XvjY1Exa6TOt1k%2Fz2zMEih4KTRC"}]}
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Content-Encoding: gzip
+CF-RAY: a66b3e6229229732-FRA
+alt-svc: h3=":443"; ma=86400
+
+{"responseCode": 200, "message": "Account deleted!"}
+[HTTP] POST https://automationexercise.com/api/verifyLogin -> 200 (1366 ms)
+HTTP 200 (1366 ms)
+Date: Tue, 08 Dec 2026 10:56:30 GMT
+Content-Type: text/html; charset=utf-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+vary: Accept,Cookie
+referrer-policy: same-origin
+x-frame-options: DENY
+x-content-type-options: nosniff
+allow: OPTIONS, POST, GET, DELETE, PUT
+x-powered-by: Phusion Passenger(R) 6.2.2
+status: 200 OK
+Server: cloudflare
+cf-cache-status: DYNAMIC
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=%2FmmQRo%2Bnjf25Iqk1aZy2NJseBa5UAUCf3qwqofzNDaNO9%2BiW0eup1j%2Fw%2FPyTjUHHyr7StmLDCt2R2EI16OzmT1Mz%2ByxUwQkTXeLgHbEo%2B6KnMagDYwh8IU0ozXXAXn5zSjUC%2Fhcb8EEr"}]}
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Content-Encoding: gzip
+CF-RAY: a66b3e68ffa8d2e2-FRA
+alt-svc: h3=":443"; ma=86400
+
+{"responseCode": 404, "message": "User not found!"}
+[TEMIZLIK] Tamam: DD-01 kullanicisini sil ve silindigini dogrula: furkan.test.179672737901014@example.com
+[HTTP] POST https://automationexercise.com/api/productsList -> 200 (1096 ms)
+HTTP 200 (1096 ms)
+Date: Tue, 08 Dec 2026 10:56:31 GMT
+Content-Type: text/html; charset=utf-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+vary: Accept,Cookie,Accept-Encoding
+referrer-policy: same-origin
+x-frame-options: DENY
+x-content-type-options: nosniff
+allow: OPTIONS, POST, GET, DELETE, PUT
+x-powered-by: Phusion Passenger(R) 6.2.2
+status: 200 OK
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server: cloudflare
+cf-cache-status: DYNAMIC
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=71gwyqrafob%2F8yZ0QezbKL%2FtFEo1YSQfmfZivxi1Nd0Ku5%2FJ1QTaBWf0LFnzfjCJxof92fguNcOsFv1kMO9icQT22fFTSyExTO0xoAyxbGzHuFbxV4v%2FJx9QP7g8fQLKHo9ZMfK85AAP"}]}
+Content-Encoding: gzip
+CF-RAY: a66b3e71ca47f46f-FRA
+alt-svc: h3=":443"; ma=86400
+
+{"responseCode": 405, "message": "This request method is not supported."}
+[HTTP] PUT https://automationexercise.com/api/brandsList -> 200 (834 ms)
+HTTP 200 (834 ms)
+Date: Tue, 08 Dec 2026 10:56:32 GMT
+Content-Type: text/html; charset=utf-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+vary: Accept,Cookie,Accept-Encoding
+referrer-policy: same-origin
+x-frame-options: DENY
+x-content-type-options: nosniff
+allow: OPTIONS, POST, GET, DELETE, PUT
+x-powered-by: Phusion Passenger(R) 6.2.2
+status: 200 OK
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server: cloudflare
+cf-cache-status: DYNAMIC
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=EDfzSWFTJus4JDw8gvZaO4N34nvIF5k9i5x7TILTV70O45JHA6czkDm34l%2FQtCL3jrtEQyKUu%2FyXF3PxxD7Bsn%2BTotgzZnM9aAE%2F6E7khMeFobNDQz1lDrSBZZLBtz1DgjQ2Sl5phw6o"}]}
+Content-Encoding: gzip
+CF-RAY: a66b3e78d848dc78-FRA
+alt-svc: h3=":443"; ma=86400
+
+{"responseCode": 405, "message": "This request method is not supported."}
+[HTTP] POST https://automationexercise.com/api/searchProduct -> 200 (911 ms)
+HTTP 200 (911 ms)
+Date: Tue, 08 Dec 2026 10:56:33 GMT
+Content-Type: text/html; charset=utf-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+vary: Accept,Cookie,Accept-Encoding
+referrer-policy: same-origin
+x-frame-options: DENY
+x-content-type-options: nosniff
+allow: OPTIONS, POST, GET, DELETE, PUT
+x-powered-by: Phusion Passenger(R) 6.2.2
+status: 200 OK
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server: cloudflare
+cf-cache-status: DYNAMIC
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=voE7OVwfCjPb1LZLJ89jpH818KDan3hB3OZc9aEVy%2FfFmbZwRdjFxLeroUibAq5W8Z0QmN2kJNNz4eFNWhwAIJKu7yhTONgfwv5NOOu5BJJGR14V1cIqq431uJ5UfKU93fN3bajHmcN1"}]}
+Content-Encoding: gzip
+CF-RAY: a66b3e7e8f65f5a7-FRA
+alt-svc: h3=":443"; ma=86400
+
+{"responseCode": 400, "message": "Bad request, search_product parameter is missing in POST request."}
+[HTTP] GET https://automationexercise.com/api/productsList -> 200 (962 ms)
+HTTP 200 (962 ms)
+Date: Tue, 08 Dec 2026 10:56:34 GMT
+Content-Type: text/html; charset=utf-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+vary: Accept,Cookie,Accept-Encoding
+referrer-policy: same-origin
+x-frame-options: DENY
+x-content-type-options: nosniff
+allow: DELETE, POST, OPTIONS, PUT, GET
+x-powered-by: Phusion Passenger(R) 6.2.2
+status: 200 OK
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server: cloudflare
+cf-cache-status: DYNAMIC
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=sD0MZHB7HpoORDo2i%2FQIAdKbO054nPyvplcZk8WsJ67wDp1O62hN3gYyXWCEcF99eoWZU7%2FxnGcT4aAZrQElpe82Yy5Pysrz4Ymn8U8lIFaNeXR7rlwDwo2zMVOEKKUP2N3mtRUCig%2FN"}]}
+Content-Encoding: gzip
+CF-RAY: a66b3e843a6e65ac-FRA
+alt-svc: h3=":443"; ma=86400
+
+{"responseCode": 200, "products": [{"id": 1, "name": "Blue Top", "price": "Rs. 500", "brand": "Polo", "category": {"usertype": {"usertype": "Women"}, "category": "Tops"}}, {"id": 2, "name": "Men Tshirt", "price": "Rs. 400", "brand": "H&M", "category": {"usertype": {"usertype": "Men"}, "category": "Tshirts"}}, {"id": 3, "name": "Sleeveless Dress", "price": "Rs. 1000", "brand": "Madame", "category": {"usertype": {"usertype": "Women"}, "category": "Dress"}}, {"id": 4, "name": "Stylish Dress", "price": "Rs. 1500", "brand": "Madame", "category": {"usertype": {"usertype": "Women"}, "category": "Dress"}}, {"id": 5, "name": "Winter Top", "price": "Rs. 600", "brand": "Mast & Harbour", "cate
+... (4859 karakter kisaltildi)
+[HTTP] GET https://automationexercise.com/api/brandsList -> 200 (1071 ms)
+HTTP 200 (1071 ms)
+Date: Tue, 08 Dec 2026 10:56:36 GMT
+Content-Type: text/html; charset=utf-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+vary: Accept,Cookie,Accept-Encoding
+referrer-policy: same-origin
+x-frame-options: DENY
+x-content-type-options: nosniff
+allow: DELETE, POST, OPTIONS, PUT, GET
+x-powered-by: Phusion Passenger(R) 6.2.2
+status: 200 OK
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server: cloudflare
+cf-cache-status: DYNAMIC
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=kS3IoFhNAUgBGfGn8z9tCqyB2mcTNwpY6bTdm%2BoW2TbhnOQDZvd4Pkpqg9sRUMQXxcEMyghkb4r5ofF32Y4dExYIaaOtvgjGmvXGWD4AqzE3nMjt%2F865%2BUDtA7fm62gsEpmtFuRVK8rB"}]}
+Content-Encoding: gzip
+CF-RAY: a66b3e8dc9ccd375-FRA
+alt-svc: h3=":443"; ma=86400
+
+{"responseCode": 200, "brands": [{"id": 1, "brand": "Polo"}, {"id": 2, "brand": "H&M"}, {"id": 3, "brand": "Madame"}, {"id": 4, "brand": "Madame"}, {"id": 5, "brand": "Mast & Harbour"}, {"id": 6, "brand": "H&M"}, {"id": 7, "brand": "Madame"}, {"id": 8, "brand": "Polo"}, {"id": 11, "brand": "Babyhug"}, {"id": 12, "brand": "Babyhug"}, {"id": 13, "brand": "Allen Solly Junior"}, {"id": 14, "brand": "Kookie Kids"}, {"id": 15, "brand": "Babyhug"}, {"id": 16, "brand": "Babyhug"}, {"id": 18, "brand": "Kookie Kids"}, {"id": 19, "brand": "Allen Solly Junior"}, {"id": 20, "brand": "Kookie Kids"}, {"id": 21, "brand": "Biba"}, {"id": 22, "brand": "Biba"}, {"id": 23, "brand": "Biba"}, {"id": 24
+... (432 karakter kisaltildi)
+[HTTP] POST https://automationexercise.com/api/searchProduct -> 200 (843 ms)
+HTTP 200 (843 ms)
+Date: Tue, 08 Dec 2026 10:56:37 GMT
+Content-Type: text/html; charset=utf-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+vary: Accept,Cookie,Accept-Encoding
+referrer-policy: same-origin
+x-frame-options: DENY
+x-content-type-options: nosniff
+allow: OPTIONS, GET, POST, DELETE, PUT
+x-powered-by: Phusion Passenger(R) 6.2.2
+status: 200 OK
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server: cloudflare
+cf-cache-status: DYNAMIC
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=5XlnpH4cIY5%2BLbFr7d1h9wvoZgjfDl5463HjxpdT3116mMo5VAwkmlFp3rE%2BrTA1cf%2FvcQcC%2BE%2BdAN%2BiLouZPFePmYysMKzUdiwu0Jct%2FN6B2ykxgO0AVMPV%2Bpj3KHIhGpwPaXx359BB"}]}
+Content-Encoding: gzip
+CF-RAY: a66b3e94cb7edbe8-FRA
+alt-svc: h3=":443"; ma=86400
+
+{"responseCode": 200, "products": [{"id": 33, "name": "Soft Stretch Jeans", "price": "Rs. 799", "brand": "Polo", "category": {"usertype": {"usertype": "Men"}, "category": "Jeans"}}, {"id": 35, "name": "Regular Fit Straight Jeans", "price": "Rs. 1200", "brand": "H&M", "category": {"usertype": {"usertype": "Men"}, "category": "Jeans"}}, {"id": 37, "name": "Grunt Blue Slim Fit Jeans", "price": "Rs. 1400", "brand": "Polo", "category": {"usertype": {"usertype": "Men"}, "category": "Jeans"}}]}
+[INFO] Tests run: 24, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 42.95 s -- in TestSuite
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 24, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  48.915 s
+[INFO] Finished at: 2026-12-08T13:56:39+03:00
+[INFO] ------------------------------------------------------------------------
