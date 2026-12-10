@@ -38,11 +38,11 @@ for ($i = 1; $i -le $Tekrar; $i++) {
     $cikti | Out-File -FilePath (Join-Path $hedef "konsol.log") -Encoding utf8
 
     $ozet = @("Uygulama: $Uygulama", "Kosu: $i", "Baslangic: $baslangic", "Bitis: $(Get-Date)", "")
-    # Fail listesi ("[ERROR]   ..."), SoftAssert devam satirlari (8 bosluk; stack trace "at ..." haric)
+    # Fail listesi ("[ERROR]   ..."), SoftAssert devam satirlari (tab ya da 8 bosluk; stack trace "at ..." haric)
     # ve son toplam satiri ("Tests run: X, Failures: Y, Errors: Z, Skipped: W").
     $ozet += $cikti | Where-Object {
         ($_ -match '^\[ERROR\]   ') -or
-        (($_ -match '^\s{8}\S') -and ($_ -notmatch '^\s+at ')) -or
+        (($_ -match '^(\t|\s{8})\S') -and ($_ -notmatch '^\s+at ')) -or
         ($_ -match 'Tests run: \d+, Failures: \d+, Errors: \d+, Skipped: \d+$')
     }
     $ozet | Out-File -FilePath (Join-Path $hedef "ozet.txt") -Encoding utf8
